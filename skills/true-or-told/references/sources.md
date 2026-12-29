@@ -1,0 +1,35 @@
+# Sources
+
+Ideas are put in our own words. Each entry says how it was used, so nobody mistakes a summary for a full reading.
+
+## Read in full
+- Edgar Allan Poe, *The Philosophy of Composition* (1846): effect and ending first, a repeated line that changes meaning, contrast, meaning kept under the surface. We do not follow his claim about the most poetic subject.
+- Sindiwe Magona, "Clawing at Stones", excerpt from *I Write the Yawning Void* (Wits University Press, 2023), in the Johannesburg Review of Books: call and answer, an involved audience, one story many tellers.
+- Video transcripts: Kallaway (four videos on story, mistakes, attention and a viral breakdown), Johnny Harris interviewed by David Perell, Jenny Hoyos interviewed by Jay Clouse, Max McCoy on small stories, and a Hindi guide to story, light and shots by Creative Mind.
+
+## Read in part
+- Aristotle, *Poetics*, S. H. Butcher translation (Project Gutenberg 1974): most chapters. One action rather than one life, turn and discovery, consistent inconsistency, believable impossibilities, seeing the scene.
+- The Sepia project's README: shape before words, and the warning against over-tidy cause and effect, which it bases on the StoryScope study (arXiv 2604.03136). We read the README, not the study.
+
+## Known from summaries, extracts or general knowledge
+- E. M. Forster, *Aspects of the Novel*: story against plot, flat and round characters.
+- Ursula K. Le Guin, *Steering the Craft*: sound, point of view, crowding and leaping.
+- Renni Browne and Dave King, *Self-Editing for Fiction Writers*.
+- Jack Hart, *Storycraft*. Robert McKee, *Story*. John Truby, *The Anatomy of Story*.
+- Stephen King, *On Writing*. Anne Lamott, *Bird by Bird*.
+- William Zinsser, *On Writing Well*. Steven Pinker, *The Sense of Style*.
+- Harold Scheub, *Story*. Nongenile Masithathu Zenani, *The World and the Word*.
+- "But, therefore": Trey Parker and Matt Stone's talk at New York University, as shown by Kallaway.
+- Kishotenketsu: general reference articles.
+- Openings, answers and closes in isiXhosa, isiZulu and Sesotho: search extracts from university papers, iafrika.org, sesotho.web.za and South African education material. Not yet checked by first-language speakers.
+- South African law: extracts from WIPO, the dtic and gov.za.
+
+## Humaniser
+Pattern list adapted from blader/humanizer (MIT), itself based on Wikipedia's "Signs of AI writing". See CREDITS.md.
+
+## Adding a source
+1. Read it. Say honestly whether it was read in full, in part or through a summary.
+2. Keep only rules that are new and useful. Write them in plain words in the matching file.
+3. List it here.
+4. If a new rule clashes with an old one, say so and let the user choose.
+5. Never paste in passages from copyrighted books.
