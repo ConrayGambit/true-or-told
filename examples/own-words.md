@@ -1,6 +1,6 @@
 # Example: a rough note becomes a family story
 
-The note was written for a test, in the way people send voice notes. The reply came from version 0.4.
+The note was written for a test, in the way people send voice notes. The reply came from version 0.4, before the skill had its own instructions for this. The job is the same.
 
 ## The note
 
@@ -28,4 +28,5 @@ Best holiday we ever had, honestly.
 
 - **It stopped at 98 words, not 200.** Anything more would have been made up. Instead it asked three questions: how they got away from the ostrich, what Mom finally said at Harding, and who got the back seat.
 - **The jokes are theirs.** Only spelling, punctuation and line breaks changed, with a few small words added.
+- **It is for the family.** They know that Margate is a South African seaside town and that Harding is on the way there, so nothing is explained. For strangers, the skill should ask.
 - **"98 or 99" stayed.** It is a doubt, and it sounds like a person remembering.

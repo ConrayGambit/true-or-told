@@ -1,0 +1,12 @@
+test,piece,done_by,ai_look_before,ai_look_after,quality_before,quality_after,readers_preferred
+1,Documentary,new writer alone,74,47,8,7,before
+1,Horror Short,new writer alone,70,60,7,8,after
+1,Poem,new writer alone,60,46,8,7,before
+1,Children's story,new writer alone,66,61,9,8,before
+1,Comic story,new writer alone,76,57,9,7,before
+1,Radio scene,new writer alone,80,55,8,7,before
+2,Short story,same writer alone,,,,,after
+2,"Documentary, 3 min (Woltemade)",same writer alone,,,,,before
+2,Novel chapters,same writer alone,,,,,before
+3,Crime story,separate sceptic and readers,,,,,before
+3,Romantic comedy scene,separate sceptic and readers,,,,,before

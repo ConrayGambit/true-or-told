@@ -52,6 +52,14 @@ Sepia rests its warning about over-tidy plots on the StoryScope study ([arXiv 26
 | Aristotle, [Poetics](https://www.gutenberg.org/ebooks/1974), translated by S. H. Butcher | In full, over two sittings |
 | E. M. Forster, [Aspects of the Novel](https://www.gutenberg.org/ebooks/70492) | The chapters on story, people, plot, and pattern and rhythm |
 | Ursula K. Le Guin, *Steering the Craft*; Renni Browne and Dave King, *Self-Editing for Fiction Writers*; Jack Hart, *Storycraft* | Reviews, interviews and contents lists |
+| Lauren Kessler, [Reporting and writing scenes](https://niemanstoryboard.org/2023/04/20/narrative-journalism-reporting-writing-scenes/) and [Endings](https://niemanstoryboard.org/stories/narrative-writing-story-structure-endings/), Nieman Storyboard (2023) | In full. Used for the true-story rules that failed and were removed |
+| Laurie Hertzel, [Six writing tips for crafting scenes](https://niemanstoryboard.org/2005/03/24/six-tips-for-crafting-scenes/), Nieman Storyboard (2005) | In full. As above |
+| Mark Kramer, [Reporting differently](https://niemanreports.org/reporting-differently/), Nieman Reports (2002) | In full. As above |
+| Jacqui Banaszynski, [End notes](https://niemanstoryboard.org/2023/05/23/narrative-writing-story-structure-ledes-endings/), Nieman Storyboard (2023) | In full. As above |
+| Adam Hochschild, [Reporting and writing historical narrative](https://niemanstoryboard.org/2014/06/29/reporting-and-writing-historical-narrative-author-adam-hochschild-on-accessible-prose-scenesetting-character-plot/), Nieman Storyboard (2014) | About three quarters. As above |
+| Ernest Shackleton, [South](https://www.gutenberg.org/ebooks/5199) (1919) | The crossing of South Georgia. Studied, and used as a test source |
+| Sol T. Plaatje, [Native Life in South Africa](https://www.gutenberg.org/ebooks/1452) (1916); Joshua Slocum, [Sailing Alone Around the World](https://www.gutenberg.org/ebooks/6317) (1900); [Narrative of Henry Box Brown](https://www.gutenberg.org/ebooks/64992) (1849) | One passage each, as test sources |
+| Captain Wright's report on the Birkenhead, [Lyttelton Times](https://paperspast.natlib.govt.nz/newspapers/LT18521009.2.19), 9 October 1852; Harold Bride's evidence, [Titanic Inquiry Project](https://www.titanicinquiry.org/USInq/AmInq02Bride01.php), 1912 | Report in full, most of the evidence. Test sources |
 | Robert McKee, *Story*; John Truby, *The Anatomy of Story*; Stephen King, *On Writing*; Anne Lamott, *Bird by Bird*; William Zinsser, *On Writing Well*; Steven Pinker, *The Sense of Style* | General knowledge only |
 
 ## Southern African storytelling
@@ -69,7 +77,7 @@ Sepia rests its warning about over-tidy plots on the StoryScope study ([arXiv 26
 - Waratah facts: [Mike Dash](https://aforteantinthearchives.wordpress.com/2009/07/08/waratah-a-fresh-look-at-the-legend-of-the-bloody-swordsman/), quoting The Times of 17 December 1910; [State Library of South Australia](https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah); [Mail & Guardian](https://mg.co.za/?p=277586), 14 July 1999, and [3 May 2004](https://mg.co.za/?p=483060). The popular version is a summary of several websites.
 - Human comparison pieces: Edward Thomas, "A Gentleman" (1917), and Stephen Leacock, "A Christmas Letter" (1910), from Project Gutenberg.
 - Maya Fowler, "Tortoise Finds His House", [African Storybook](https://africanstorybook.org) (CC BY), from the [global-asp/asp-source](https://github.com/global-asp/asp-source) repository. Used as a human comparison piece.
-- Five stories and personal accounts by unnamed Reddit writers, from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts). Used for comparison, or as raw material in two tests. Neither they nor the pieces made from them are copied here.
+- Five stories and personal accounts by unnamed Reddit writers, from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts). Used for comparison, or as raw material for two pieces in the third test. Neither they nor the pieces made from them are copied here.
 - Ursula Nafula, "My first pair of shoes", African Storybook (CC BY). Used as a human comparison piece.
 - Woltemade and Dick King facts: Wikipedia, on [Wolraad Woltemade](https://en.wikipedia.org/wiki/Wolraad_Woltemade) and [Dick King](https://en.wikipedia.org/wiki/Dick_King).
 

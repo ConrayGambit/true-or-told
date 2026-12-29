@@ -6,7 +6,7 @@ For filming, 3D scenes and image prompts. Habits, not laws. The story decides.
 |---|---|
 | Place, loneliness, scale | Wide shot |
 | Conversation | Medium shot |
-| Hero, confidence | Hip-up shot, camera slightly low |
+| Hero, confidence | From the hips up, camera slightly low |
 | Emotion | Close-up |
 | This detail matters | Extreme close-up |
 | Power | Low angle |

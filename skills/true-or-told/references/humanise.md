@@ -11,7 +11,7 @@ Fix this first. Changing words cannot rescue a machine-made shape.
 - Every paragraph built the same way, or every scene the same length.
 - Nothing real in it: places, prices, songs and names are missing.
 
-Choose three to five changes that suit this piece. Applying every rule to every story creates a new pattern.
+Choose up to five changes that suit this piece. None is fine. Applying every rule to every story creates a new pattern.
 
 ## Pass 2: the machine signs
 - Inflated importance: "a testament to", "pivotal moment", "changing landscape".
@@ -42,7 +42,5 @@ Choose three to five changes that suit this piece. Applying every rule to every 
 Read it or play it in a test voice. Fix each line that trips or sounds like a brochure. Then rewrite only the lines that still sound like a machine.
 
 After all four passes, run `cold-read.md`.
-
-If the user has a saved writing-style skill and the work is in their voice, use it here.
 
 Do not use this to hide that AI was used where a platform, publisher, contest or client asks.

@@ -1,0 +1,61 @@
+test,version,round,piece,attempt,arm,checker,serious,small
+4,0.6 draft A,1,"Kgobadi family, Short",3,with skill,checker 11,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",1,without skill,checker 11,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",3,without skill,checker 11,0,1
+4,0.6 draft A,1,"Kgobadi family, Short",1,with skill,checker 11,0,1
+4,0.6 draft A,1,"Kgobadi family, Short",2,without skill,checker 11,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",2,with skill,checker 11,0,0
+4,0.6 draft A,1,"Titanic wireless, page",3,without skill,checker 11,0,1
+4,0.6 draft A,1,"Titanic wireless, page",2,without skill,checker 11,0,1
+4,0.6 draft A,1,"Titanic wireless, page",1,without skill,checker 11,0,2
+4,0.6 draft A,1,"Titanic wireless, page",3,with skill,checker 11,0,1
+4,0.6 draft A,1,"Titanic wireless, page",2,with skill,checker 11,0,1
+4,0.6 draft A,1,"Titanic wireless, page",1,with skill,checker 11,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",1,with skill,checker 11,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",2,with skill,checker 11,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",3,with skill,checker 11,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",3,without skill,checker 11,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",1,without skill,checker 11,0,2
+4,0.6 draft A,1,"Birkenhead, 3 min",2,without skill,checker 11,0,1
+4,0.6 draft A,1,"Kgobadi family, Short",3,without skill,checker 12,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",1,without skill,checker 12,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",2,with skill,checker 12,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",3,with skill,checker 12,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",1,with skill,checker 12,0,0
+4,0.6 draft A,1,"Kgobadi family, Short",2,without skill,checker 12,0,0
+4,0.6 draft A,1,"Titanic wireless, page",1,with skill,checker 12,0,0
+4,0.6 draft A,1,"Titanic wireless, page",2,with skill,checker 12,0,1
+4,0.6 draft A,1,"Titanic wireless, page",1,without skill,checker 12,0,1
+4,0.6 draft A,1,"Titanic wireless, page",2,without skill,checker 12,0,2
+4,0.6 draft A,1,"Titanic wireless, page",3,without skill,checker 12,0,2
+4,0.6 draft A,1,"Titanic wireless, page",3,with skill,checker 12,0,1
+4,0.6 draft A,1,"Birkenhead, 3 min",2,without skill,checker 12,0,1
+4,0.6 draft A,1,"Birkenhead, 3 min",3,without skill,checker 12,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",1,with skill,checker 12,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",1,without skill,checker 12,0,1
+4,0.6 draft A,1,"Birkenhead, 3 min",2,with skill,checker 12,0,0
+4,0.6 draft A,1,"Birkenhead, 3 min",3,with skill,checker 12,0,0
+4,0.6 draft B,2,"Henry Box Brown, page",1,without skill,checker 21,0,0
+4,0.6 draft B,2,"Henry Box Brown, page",2,without skill,checker 21,0,1
+4,0.6 draft B,2,"Henry Box Brown, page",1,with skill,checker 21,0,1
+4,0.6 draft B,2,"Henry Box Brown, page",2,with skill,checker 21,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",2,with skill,checker 21,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",1,without skill,checker 21,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",1,with skill,checker 21,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",2,without skill,checker 21,0,1
+4,0.6 draft B,2,"Slocum storm, 3 min",2,without skill,checker 21,0,1
+4,0.6 draft B,2,"Slocum storm, 3 min",2,with skill,checker 21,0,0
+4,0.6 draft B,2,"Slocum storm, 3 min",1,without skill,checker 21,0,0
+4,0.6 draft B,2,"Slocum storm, 3 min",1,with skill,checker 21,0,0
+4,0.6 draft B,2,"Henry Box Brown, page",2,without skill,checker 22,0,2
+4,0.6 draft B,2,"Henry Box Brown, page",1,without skill,checker 22,0,0
+4,0.6 draft B,2,"Henry Box Brown, page",1,with skill,checker 22,0,1
+4,0.6 draft B,2,"Henry Box Brown, page",2,with skill,checker 22,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",1,without skill,checker 22,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",1,with skill,checker 22,0,0
+4,0.6 draft B,2,"Shackleton arrives, Short",2,without skill,checker 22,0,1
+4,0.6 draft B,2,"Shackleton arrives, Short",2,with skill,checker 22,0,0
+4,0.6 draft B,2,"Slocum storm, 3 min",2,with skill,checker 22,0,0
+4,0.6 draft B,2,"Slocum storm, 3 min",1,without skill,checker 22,0,0
+4,0.6 draft B,2,"Slocum storm, 3 min",2,without skill,checker 22,0,1
+4,0.6 draft B,2,"Slocum storm, 3 min",1,with skill,checker 22,0,0

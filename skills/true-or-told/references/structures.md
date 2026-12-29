@@ -1,6 +1,6 @@
 # Structures
 
-Do not force every story into one shape. If the choice is open, offer two with one line each.
+Do not force every story into one shape. For long work, offer two with one line each. For short work, choose one yourself.
 
 | Structure | Shape | Good for |
 |---|---|---|

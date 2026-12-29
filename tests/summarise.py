@@ -1,4 +1,4 @@
-"""Rebuild the tables in SCORES.md from scores.csv and choices.csv.
+"""Rebuild the tables in SCORES.md from the CSV files here.
 
 Run: python tests/summarise.py
 Needs only Python. Change nothing here to add a score: add a line to the CSV files.
@@ -16,6 +16,7 @@ def read(name):
 
 
 def mean(values):
+    values = [v for v in values if v is not None]
     return sum(values) / len(values) if values else None
 
 
@@ -54,7 +55,7 @@ for (test, rnd, piece), r in runs.items():
     ]
     print("| " + " | ".join(cells) + " |")
 
-print("\nTests 2 and 3, by kind\n")
+print("\nSince version 0.4, by kind\n")
 print("| Kind | Pieces | AI look, with | without | Quality, with | without | Reader votes for the skill |")
 print("|---|---|---|---|---|---|---|")
 for kind in ("fiction", "true", "own words"):
@@ -68,6 +69,12 @@ for kind in ("fiction", "true", "own words"):
         show(mean(group("quality", WITH))), show(mean(group("quality", WITHOUT))),
         f"{sum(votes)} of {len(votes)}",
     ]) + " |")
+facts = read("facts.csv")
+print("\nFactual slips in true stories, two checkers together\n")
+for arm in (WITH, WITHOUT):
+    mine = [f for f in facts if f["arm"] == arm]
+    print(f"{arm}: serious {sum(int(f['serious']) for f in mine)}, small {sum(int(f['small']) for f in mine)}")
+
 human = [float(r["score"]) for r in scores if r["kind"] == "human"]
 marks = read("behaviour.csv")
 print("\nFollowing instructions\n")

@@ -55,6 +55,7 @@ One reviewer scored each piece for AI look. The documentary used the [first test
 - Round 2 reused two briefs that the skill had met before: the novel brief from round 1, and the Waratah brief from the first test.
 - One attempt per piece. Gaps of half a point or a few percent may be chance.
 - Two of the three human pieces were amateur stories with rough edges, which makes them easy to spot. The third was a published picture book, which some reviewers partly recognised.
+- The same script without the skill, on the Waratah, scored 70 for AI look in the first test and 85 here. That is how much this score can move by chance.
 - Small wording changes were made to the skill after round 2: one line on what to do when form rules and the sign list disagree.
 
 ## Comparison pieces

@@ -2,12 +2,30 @@
 
 Newest first. Each version is also a tag in this repository.
 
+## 0.6.0 (29 December 2026)
+
+**Why:** a fourth test, on true stories only, using real first-person records. See [the results](tests/2026-12-29-v0.6/README.md).
+
+**Changed**
+- The skill no longer uses its own writing rules on true stories. Two new sets of rules were tried. Blind AI readers preferred the versions written without the skill in 27 of 30 votes, so neither set was kept.
+- True stories are now written first without the skill's rules, then checked line by line. This check has not been tested as a separate step.
+- New rule for invented stories: "hide the meaning, never the events."
+
+**Fixed after a reader's complaint**
+- The Green Cup example never said what had happened to the mother, so its ending made no sense. Rewritten.
+- That should have been caught, so the whole repository was read again, this time by four fresh AI readers as well. About 40 instructions in the skill were unclear, contradicted each other or led nowhere, and were corrected. Examples: the user's own true story had two opposite procedures, an advert with missing facts was both refused and required, and there was no way to ask only for a fact-check.
+- Pages that claimed more than the tests show were corrected: the cold read's poor results were missing from SCORES.md, two marks were disputed but not mentioned, and gaps in AI look were shown as gains although they could be chance.
+
+**Added**
+- `true-stories.md`, all 30 test pieces, the two failed sets of rules, and data files for the fact checks and the cold read.
+- Where to find each pair, for people who want to score them.
+
 ## 0.5.2 (29 December 2026)
 
 No change to the skill itself.
 
 - [SCORES.md](SCORES.md): is it worth using, every score, what it costs, and where help is needed.
-- All single scores, votes and marks as data files, with a small program that rebuilds the tables.
+- Scores, votes and marks as data files, with a small program that rebuilds the tables.
 - The 18 requests were also answered without the skill and marked blind. The skill follows its rules better, but its first replies were found less useful.
 - Contribution guide rewritten around testing.
 - Corrected: invented pieces scored 75 to 91 for AI look since 0.4, not "85 to 90".

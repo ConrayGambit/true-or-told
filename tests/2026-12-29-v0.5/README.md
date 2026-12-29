@@ -33,19 +33,20 @@ Same method as [before](../2026-12-29-v0.4/README.md): AI look from 0 (surely a 
 | Romantic comedy scene | 90.5 | 90.5 | 8.5 | 8.0 | **Both with** |
 | True Short, 50 seconds | 87.5 | 81 | 7.0 | 7.0 | One each |
 | Memoir from someone's own account | **14** | 35 | 6.75 | 8.0 | Both without |
+| Three human pieces (round 1) | 6 | | | | |
 | *Round 2, after repairs* | | | | | |
 | Family story from someone's own account | 10 | 14 | 7.75 | 7.75 | One each |
 | Three-minute documentary | 88 | 91 | 7.75 | 7.75 | One each |
-| Three human pieces | 6 | | | | |
+| Two human pieces (round 2) | 8.5 | | | | |
 
 In round 1 the memoir gave away how things ended before the tense scene was over. Round 2 used a different person's account.
 
 ## What this shows
 
 1. **A person's own words matter most.** Pieces built from a real account averaged 10 to 35 for AI look. Everything invented or built from a fact sheet averaged 81 to 91, with or without the skill.
-2. **For invented stories the skill no longer lowers the AI look.** It was about 5 points better in the last tests and level in these.
+2. **For invented stories the skill no longer lowers the AI look.** It was about 5 points lower in the last tests and 2.5 in these. Both gaps are small enough to be chance.
 3. **Fiction is better with the skill.** Across all tests since 0.4 began, both readers chose it in seven of eight fiction pieces.
-4. **True stories are level at best.** No wins, two losses and four draws. Its true pieces were more careful with facts: in round 2, readers found two overstated claims in the version without the skill and none of that kind in the skill's.
+4. **True stories and people's own accounts are level at best.** Counting both kinds, no wins, two losses and four draws. Its true pieces were more careful with facts: in round 2, readers found two overstated claims in the version without the skill and none of that kind in the skill's.
 
 ## Limits
 
@@ -56,7 +57,7 @@ In round 1 the memoir gave away how things ended before the tense scene was over
 
 ## Not copied here
 
-Both personal accounts, and the pieces made from them, belong to people who posted them in public and did not agree to appear here. They come from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts), test rows 1167 and 9307. Comparison stories: rows 1118 and 1333, and Ursula Nafula's "My first pair of shoes", [African Storybook](https://africanstorybook.org), CC BY.
+Both personal accounts, and the pieces made from them, belong to people who posted them in public and did not agree to appear here. They come from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts), test rows 1167 and 9307. Row 1167 had also been one of the human comparison stories in the [second test](../2026-12-29-v0.4/README.md). Comparison stories: rows 1118 and 1333, and Ursula Nafula's "My first pair of shoes", [African Storybook](https://africanstorybook.org), CC BY.
 
 ## The pieces
 

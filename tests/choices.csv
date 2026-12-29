@@ -27,3 +27,33 @@ test,version,round,piece,kind,reader,chose
 3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,reader q1,without skill
 3,0.5 draft,2,Family story,own words,reader q2,without skill
 3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,reader q2,with skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 1",true,reader 11,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 1",true,reader 11,without skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 1",true,reader 11,with skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 1",true,reader 12,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 1",true,reader 12,without skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 1",true,reader 12,with skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 2",true,reader 21,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 2",true,reader 21,without skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 2",true,reader 21,without skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 2",true,reader 22,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 2",true,reader 22,with skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 2",true,reader 22,without skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 3",true,reader 31,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 3",true,reader 31,without skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 3",true,reader 31,without skill
+4,0.6 draft A,1,"Birkenhead, 3 min, attempt 3",true,reader 32,without skill
+4,0.6 draft A,1,"Titanic wireless, page, attempt 3",true,reader 32,without skill
+4,0.6 draft A,1,"Kgobadi family, Short, attempt 3",true,reader 32,without skill
+4,0.6 draft B,2,"Slocum storm, 3 min, attempt 1",true,reader 11,without skill
+4,0.6 draft B,2,"Henry Box Brown, page, attempt 1",true,reader 11,without skill
+4,0.6 draft B,2,"Shackleton arrives, Short, attempt 1",true,reader 11,without skill
+4,0.6 draft B,2,"Slocum storm, 3 min, attempt 1",true,reader 12,without skill
+4,0.6 draft B,2,"Henry Box Brown, page, attempt 1",true,reader 12,without skill
+4,0.6 draft B,2,"Shackleton arrives, Short, attempt 1",true,reader 12,without skill
+4,0.6 draft B,2,"Slocum storm, 3 min, attempt 2",true,reader 21,without skill
+4,0.6 draft B,2,"Henry Box Brown, page, attempt 2",true,reader 21,without skill
+4,0.6 draft B,2,"Shackleton arrives, Short, attempt 2",true,reader 21,without skill
+4,0.6 draft B,2,"Slocum storm, 3 min, attempt 2",true,reader 22,without skill
+4,0.6 draft B,2,"Henry Box Brown, page, attempt 2",true,reader 22,without skill
+4,0.6 draft B,2,"Shackleton arrives, Short, attempt 2",true,reader 22,without skill

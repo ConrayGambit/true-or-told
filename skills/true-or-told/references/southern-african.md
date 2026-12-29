@@ -1,6 +1,6 @@
 # Southern African storytelling
 
-A starting point, written from published sources, not by a community storyteller. Practice differs by language, family and teller. Corrections from storytellers and first-language speakers are wanted and take priority over anything here.
+A starting point, written from published sources and, for the openings and closes in the table, search extracts. Not written by a community storyteller. Practice differs by language, family and teller. Corrections from storytellers and first-language speakers are wanted and take priority over anything here.
 
 ## What to learn from it
 

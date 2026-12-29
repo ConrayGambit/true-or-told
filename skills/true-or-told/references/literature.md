@@ -1,5 +1,7 @@
 # Literature
 
+For invented stories, stories based on fact, and page non-fiction such as how-to and essays. True stories about other people follow `true-stories.md`.
+
 The page can live inside a mind, slow time and let the reader build the picture. Do not write a novel like a Short.
 
 ## Plan
@@ -8,13 +10,13 @@ The page can live inside a mind, slow time and let the reader build the picture.
 3. Main characters.
 4. Structure, with the ending.
 5. Scene or chapter list, one line each. Check the main line for cause. For natural or loose settings, mark where life stays loose.
-6. A sample page in the chosen voice. Get approval before drafting more.
+6. Long work only: a sample page in the chosen voice. Get approval before drafting more.
 
 ## Characters
 - For each main one: want, need, fear, secret, contradiction, and how they speak.
 - Rounded characters can surprise us and still be believed. If they never surprise, they are flat. If the surprise does not convince, they are flat and pretending.
 - Flat characters fit in one sentence. They are easy to remember and best when comic. A serious one who repeats the same note soon bores.
-- If someone is inconsistent, make them consistently inconsistent.
+- If someone is inconsistent, let it be a habit people know them for.
 - The villain thinks they are right.
 - Reveal character by what people choose and avoid, not by description.
 - Main characters end changed, or refuse to change and pay for it. Do not end every story with growth and acceptance.
@@ -29,11 +31,11 @@ The page can live inside a mind, slow time and let the reader build the picture.
 Raise the question within the first few lines. A slow, pleasant start still needs one thing out of place.
 
 ## Scenes
-- Each has a goal, a snag and a change. If nothing changes, cut it or fold it into another.
+- Each has a goal, a snag and a change. If nothing changes, cut it or fold it into another, unless it is a loose end kept on purpose.
 - Picture the room before writing it. Mistakes show up when you can see where everyone stands.
 - Enter late, leave early.
 - Follow a big scene with a short reaction: feeling, thought, new decision.
-- Crowd the page where it matters. Leap over what does not.
+- Put many details where it matters. Skip quickly over what does not.
 - Plain words, with a few surprising ones. Too many comparisons make a riddle.
 - Keep fine writing for the quiet places. In action and strong feeling, plain words.
 - End a chapter on a question, a choice or a changed situation. Not always a cliffhanger.
@@ -68,12 +70,12 @@ For natural and loose settings. A plot that uses everything feels built.
 |---|---|---|
 | Flash fiction | One moment, much unsaid, a last line that changes the first | Under 1,000 |
 | Short story | One effect, few people, begins near the end | Up to 7,500 |
+| Long short story | As a short story, with room for a second thread | 7,500 to 17,500 |
 | Novella | One main line, little subplot | 17,500 to 40,000 |
 | Novel | Subplots that test the same question; a real shift near the middle | 40,000 and up |
 | Series | Each book ends its own story; one larger question stays open | |
-| Memoir | Who you were then and, if they tell you, who you are now. A question, not a whole life. Read `own-words.md` | |
-| True narrative | Scenes built from records and interviews, with notes on every source | |
-| History, biography | Follow a person; separate record, inference and legend | |
+| Memoir (the user's own) | Who you were then and, if they tell you, who you are now. A question, not a whole life. Read `own-words.md` | |
+| True narrative, history, biography | Follow `true-stories.md` instead of this file | |
 | Business or how-to | One promise, one idea per chapter, true cases, a next step | |
 | Essay | A question followed openly, able to change its mind | |
 | Children's | The child solves the problem; repetition; read aloud; words suited to the age | Picture book often under 600 |
@@ -109,7 +111,7 @@ Follow the publisher's or contest's own limits when they exist.
 4. Does the tightness match the setting?
 5. Dialogue and voice: read aloud.
 6. Sentences: weak adverbs, repeated points, throat-clearing.
-7. `humanise.md`, then spelling and consistency.
+7. `humanise.md` once, then spelling and consistency.
 
 ## Between page and screen
 A chapter usually gives one long video and two or three Shorts, each with its own question. Thoughts become actions or voice-over. Going the other way, add what the camera could not see: thought, smell, memory.
