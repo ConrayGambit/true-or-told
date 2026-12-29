@@ -6,20 +6,22 @@ What is known to be wrong, what comes next, and what is only an idea.
 
 | # | Problem | Status |
 |---|---|---|
-| 1 | Text made with the skill can still look machine-made. Best average so far: 54 out of 100, where 0 is surely a person | Cold read added in 0.3.0. The final version of it has not been tested |
-| 2 | Changes that lowered the AI look also made most pieces less enjoyable (average 8.2 down to 7.3) | Quality guard added in 0.3.0, not tested |
-| 3 | The skill has not beaten "no skill" on quality. Results were about even | Open |
+| 1 | Text made with the skill still looks machine-made: about 79 out of 100, against about 85 without it and 3 to 20 for human pieces | Slightly better in 0.4.0, not solved |
+| 2 | Making text look less like AI could make it worse to read | Improved in 0.4.0. Cutting is now limited when no second reader is available |
+| 3 | The skill had not beaten "no skill" on quality | Improved. Preferred in 4 of 6 pieces, then the novel in a second round. Long documentary is still a draw |
 | 4 | Every test writer and reviewer so far is an AI | Open, needs people |
-| 5 | isiXhosa, isiZulu and Sesotho openings and closes come from published extracts | Needs first-language speakers |
-| 6 | Several books are known only from summaries | Open |
-| 7 | Long fiction has never been tested | Open |
+| 5 | isiXhosa, isiZulu and Sesotho openings and closes come from published extracts | Open, needs first-language speakers |
+| 6 | Several books are known only from summaries | Partly done: Forster's main chapters and the *Poetics* are read |
+| 7 | Long fiction | Two chapters tested. A whole novel has not been |
+| 8 | The full cold read, with separate fresh readers for one piece, has not been tested as a whole | Open |
 
-## Next: 0.4
+## Next: 0.5
 
-1. Repeat the blind test with version 0.3, new briefs, balanced order, and human pieces the reviewers will not recognise.
-2. Add human readers.
-3. Have the southern African table checked and corrected.
-4. Read *Aspects of the Novel* and the rest of the *Poetics*, then update the rules.
+1. Human readers, including people who do not know AI is involved.
+2. Test the full cold read with separate readers.
+3. Test starting from the user's own notes or voice recording. This is the most promising idea for work that sounds like a person, because a person supplies the raw material.
+4. Have the southern African table checked and corrected.
+5. Better documentary openings and endings.
 
 ## Proposed, not decided
 

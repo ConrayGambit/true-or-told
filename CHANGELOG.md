@@ -2,6 +2,26 @@
 
 Newest first. Each version is also a tag in this repository.
 
+## 0.4.0 (29 December 2026)
+
+**Why:** repairs from new tests with new pieces. See [the results](tests/2026-12-29-v0.4/README.md).
+
+**Added**
+- Children's stories, middle chapters of a novel, comic timing, and how to handle work when nobody can answer.
+- "Let life in": loose ends, returning things that change, and endings that go stiff, from a reading of Forster's *Aspects of the Novel*.
+- Short documentary length.
+
+**Changed**
+- Cold read rebuilt as four steps: sceptic, edit, reader, decide. A writer working alone may make only safe changes.
+- The sign list is read before drafting as well as after.
+- The tightness setting decides how much should pay off.
+
+**Fixed**
+- The skill asked for payoffs and then marked them as a fault.
+- True stories could stop at the tensest moment to discuss sources.
+- A line in `humanise.md` had landed in the middle of a list.
+- The rest of the *Poetics* has been read, and the source list says so.
+
 ## 0.3.0 (29 December 2026)
 
 **Why:** a blind test showed that 0.2.0 did not make writing look less machine-made. See [the results](tests/2026-12-29/README.md).

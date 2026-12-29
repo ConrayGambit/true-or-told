@@ -2,7 +2,7 @@
 
 **A storytelling skill for the screen and the page.** It starts with one question: is this true, or is it told?
 
-[![Version 0.3.0](https://img.shields.io/badge/version-0.3.0-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
+[![Version 0.4.0](https://img.shields.io/badge/version-0.4.0-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
 
 For Claude and other AI agents that read `SKILL.md`. Use it for Shorts, documentaries, ads, short stories, novels, memoirs, poems, radio, comedy and children's books.
 
@@ -32,7 +32,11 @@ For Claude and other AI agents that read `SKILL.md`. Use it for Shorts, document
 
 ## Does it work?
 
-Partly, and we publish the evidence. In our [first blind test](tests/2026-12-29/README.md), version 0.2 was no better than using no skill, and its writing still looked like AI. The new cold read cut that look from 71 to 54 out of 100, but readers liked most of the originals more. Version 0.3 tries to fix that and has not been tested yet. All reviewers so far were AI.
+Partly, and we publish the evidence.
+
+- **Quality:** in the [latest blind tests](tests/2026-12-29-v0.4/README.md), both readers preferred the skill's version in four of six pieces. After repairs they also preferred its novel chapters, and split on a long documentary.
+- **Looking AI-made:** a little better, not solved. Its writing scored about 79 out of 100 for AI look, against about 85 without the skill. Human pieces scored 3 to 20.
+- **Limits:** all the reviewers so far were AI, with one attempt per piece.
 
 ## Project pages
 
@@ -41,7 +45,7 @@ Partly, and we publish the evidence. In our [first blind test](tests/2026-12-29/
 | [Version history](CHANGELOG.md) | What changed and why |
 | [Roadmap](ROADMAP.md) | Known problems, next repairs, proposals |
 | [Credits and sources](CREDITS.md) | Every person, video, book and repository used |
-| [Tests](tests/2026-12-29/README.md) | Method, results, limits and all test pieces |
+| [Latest tests](tests/2026-12-29-v0.4/README.md), [first test](tests/2026-12-29/README.md) | Method, results, limits and all test pieces |
 | [Contributing](CONTRIBUTING.md) | How to help |
 
 ## Licence

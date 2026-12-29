@@ -14,4 +14,6 @@ Do not force every story into one shape. If the choice is open, offer two with o
 | Mosaic | Several people, one event | Community history, literary fiction |
 | Mystery | The crime first, then backwards to the cause | Detective, investigation |
 
+**Shape has a price.** The neater the pattern, the more of life has to be cut to fit it. Choose a strict shape for short work, the stage and folk tales. Give longer work a looser one.
+
 **One action, not one life.** A hero does not make a story whole. Choose one action and leave out true or lovely events that do not belong to it. This matters most in memoir, biography and history.

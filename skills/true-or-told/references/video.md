@@ -8,7 +8,7 @@ Make the truth list first, unless it is pure fiction. Then write the last line, 
 - For practice or small stories: pick something ordinary and write three lines (set-up, snag, ending) and the feeling.
 
 ## Last line
-A sharp line, question, joke, reveal, or a reference fans will quote. End right after the payoff, with no recap. For a Short, let it lead back into the first line so it loops.
+A sharp line, question, joke, reveal, or a reference fans will quote. End right after the payoff, with no recap. In a true story, end on a person rather than a date, award or statistic. For a Short, let it lead back into the first line so it loops.
 
 ## First line
 - What and why it matters, then who and how, then when and where.
@@ -25,8 +25,9 @@ A sharp line, question, joke, reveal, or a reference fans will quote. End right 
 - Pull to the end with a countdown: three steps, a closing circle, a deadline.
 - Give people a handhold: a film, brand, place or name they know.
 - Explain hard things twice: once correctly, once as a picture a child would understand.
-- Mix line lengths. After a long line, a jab of two to four words.
+- Mix line lengths. After a long line, a jab of two to four words. A few jabs in a script, not one after every line.
 - Talk to one friend. "Let me show you", not a lecture. The viewer is clever but does not know the background.
+- True stories: never stop the most tense moment to discuss sources. Put the doubt where the claim is made, in a few words, or in a calm place before or after. If the whole story rests on one weak source, say so once, and put the detail in the description.
 - In a long video, slow down once near the end and say what it means for people. Show both sides of a complicated truth.
 
 ## Starting a conversation in the comments
@@ -75,7 +76,7 @@ First frame clear with the sound off? Each picture shows what is said? A last li
 After posting, look at where people leave and change that moment next time.
 
 ## Lengths
-About 150 spoken words a minute, plus pauses. Count the words before showing the script. Starting points only; the user's brief and the channel's own results come first.
+About 150 spoken words a minute, plus pauses. Comedy with sight gags needs fewer, about 100 to 130. Count the words before showing the script. Starting points only; the user's brief and the channel's own results come first.
 
 | Format | Shape | Length | Words |
 |---|---|---|---|
@@ -84,5 +85,6 @@ About 150 spoken words a minute, plus pauses. Count the words before showing the
 | Instagram Reel, must work muted | 9:16 | 15 to 45 s | 35 to 110 |
 | Ad | 9:16 or 1:1 | 15 to 30 s | 35 to 75 |
 | Website explainer | 16:9 | 60 to 90 s | 150 to 225 |
+| Short documentary | 16:9 or 9:16 | 2 to 5 min | 300 to 750 |
 | YouTube video | 16:9 | 6 to 12 min | 900 to 1,800 |
 | Long story or documentary | 16:9 | 15 to 30 min | 2,000 to 4,000 |

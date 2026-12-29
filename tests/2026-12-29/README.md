@@ -37,7 +37,7 @@ AI look, 0 is surely a person and 100 surely AI. Quality is the editor's score o
 | Radio scene | 80 | 55 | 8 | 7 | Before |
 | **Average** | **71** | **54.3** | **8.2** | **7.3** | |
 
-**The cold read lowered the AI look every time, but the reader preferred the original five times out of six.** Version 0.3.0 therefore keeps a change only when quality holds. That final rule has not been tested yet.
+**The cold read lowered the AI look every time, but the reader preferred the original five times out of six.** Version 0.3.0 therefore keeps a change only when quality holds. That final rule was not tested here. See the [next test](../2026-12-29-v0.4/README.md).
 
 ## What gave the writing away
 

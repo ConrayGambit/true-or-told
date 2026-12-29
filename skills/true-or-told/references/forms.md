@@ -24,4 +24,5 @@
 - Put the funny word near the end of the line, then stop talking.
 - Status changes are funny: the person in charge loses it, or gets it back in a worse way.
 - Vary the spacing. A run of jokes, then plain ground. A joke closing every paragraph gets tiring.
+- One simple silly idea that keeps growing beats several clever ones.
 - Laugh with people who have less power, at people who misuse it.

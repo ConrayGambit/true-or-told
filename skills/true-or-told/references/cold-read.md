@@ -1,43 +1,42 @@
 # Cold read: does this look machine-made, and is it still good?
 
-Run this last, on every finished draft. Removing AI words is not enough. In our own blind test, clean vocabulary with a too-perfect shape was still marked as AI. The aim is a better, more human piece, not beating a detector. No sign proves who wrote something.
+Run this last. Clean words are not enough: in our blind tests, a too-perfect shape was still marked as AI. The aim is a better piece, not beating a detector. No sign proves who wrote something.
 
-## Two readers, two questions
+**It works best before the draft.** Read the list below, then write. Cutting afterwards often costs more than it gains.
 
-| Reader | Question | Must not |
-|---|---|---|
-| Sceptic | Which lines and habits look machine-made? | Judge quality |
-| Reader | Which version would you rather read, hear or watch? | Be told which version is new, or that AI is the subject |
+## Order
+1. **Sceptic.** Reads the draft and reports up to four signs, each with a quote. "Leave it alone" is a proper answer.
+2. **Edit.** Make a second version with the fewest changes that answer those signs. Keep the first.
+3. **Reader.** Gets both versions in any order, is not told which is new or that AI is the subject, and picks the one to publish.
+4. **Decide change by change.** Keep only what the reader prefers. If nothing is better, publish the first version.
 
-Best: two fresh readers who did not write the piece, such as separate agents, new chats or people. Otherwise the writer does both passes separately and says so. Quotes, not self-scores: writers pass their own work.
+Sceptic and reader should be people or fresh agents who did not write the piece.
 
-**The rule:** keep a change only if the sceptic's worry goes down and the reader does not prefer the old version. If the two disagree, keep the better piece, or offer the user both. Often the best result is the old draft with two or three of the new touches.
+**Working alone?** You cannot do this blind, so do less. In our test, one writer doing both jobs improved one piece of three and harmed two. Alone, for the cold read make only these safe changes: cut a line that explains a feeling already shown, cut an announcement, and correct facts. Ordinary editing is separate and still allowed. Do not cut endings, jokes or a character's lively line. Tell the user no second reader saw it.
 
 ## What the sceptic looks for, strongest first
-1. **Everything pays off.** List every named object and person. If nearly all return or solve something, it reads as built.
-2. **The prize ending.** The last line is short, flat and quotable, or returns to a planted object.
-3. **Every line of dialogue is a good line.** Nobody rambles, mishears, repeats or is dull.
-4. **Even spacing.** One joke, twist or image per paragraph, at a steady beat.
-5. **Announcing.** "Here's the part that...", "Now the dream.", "No sword. No blood.", or a closing line that sums up what was just told.
-6. **Feeling hidden in an object or a silence, on cue.** Once is good. Twice is a habit.
-7. **Threes, mirrors and neat steps** outside picture books and folk tales.
-8. **Postcard details** that prove the place instead of showing how this person sees it.
-9. **Stock company:** the dry older woman, the flustered office man, everyone lovable, no real harm.
-10. **Placed looseness.** Exactly one stray detail per piece, or every ending drifting off on ordinary life. This is what careless use of this file looks like.
+1. **Everything pays off.** Nearly every named object and person returns or solves something. Judge it against the tightness setting: expected in tight work, a fault in natural or loose work.
+2. **The prize ending.** The last line of the piece, or of every scene and paragraph, is short, sly and quotable.
+3. **Everyone is dry and clever.** All speakers dodge the question in the same witty way. Nobody rambles, repeats or says the plain thing.
+4. **Even spacing.** One joke, twist, exact figure or odd detail per paragraph, at a steady beat.
+5. **Drumbeats.** Strings of one-line paragraphs.
+6. **Announcing.** "Here's the part that...", or a closing line that sums up what was just told.
+7. **Feeling shown only through an object, a chore or a silence, on cue.** Once is good. Twice is a habit.
+8. **The wise narrator.** Neat sayings about people in general.
+9. **Threes, mirrors and neat reversals** outside picture books and folk tales.
+10. **Stock company:** the dry older woman, the flustered office man, everyone lovable, no real harm.
+11. **Planted mess.** One stray detail per piece, or every ending drifting off on ordinary life. Careless use of this file looks like this.
 
-## What to do
-Report up to four signs, each with a quote. "Leave it alone" is a proper answer. Then make the fewest changes that help, to the shape and not the wording:
-- Ending: cut the last line, or move the best line a little earlier. If the piece gets weaker, put it back.
-- Let one planted thing never arrive. Do not add clutter to look human.
+## Changes that usually help
+- Say the thing instead of announcing it.
 - Give someone a plain, clumsy or mistaken line.
 - Put two beats close together, then go a while without one.
-- Say the thing instead of announcing it.
+- Join one-line paragraphs into a normal one.
 - Let someone be unfair, bored or wrong, and leave it.
 
-**Keep a real laugh, a strong image or a satisfying payoff even if it is on the list.** Good sketches, farces and picture books are tidy on purpose.
-
 ## Leave alone
-- Facts, sources and honest doubts. But do not put "he said" on every line. Say once, clearly, whose word a passage rests on, then again only where it changes.
-- Conventions the form needs: repetition in picture books, economy in a joke or a 30-second video, rhyme in a rhymed poem.
+- A real laugh, a strong image, a satisfying payoff, or an ending readers like, even if it is on the list. In our test a cold read cut a closing line only because it returned to an earlier detail. Both readers wanted it back.
+- Facts, sources and honest doubts.
+- What the form needs. When this list and a form's own rules disagree, the form wins: a sharp last line in a Short is right. The fault is doing it in every line, scene and piece. Examples: repetition in picture books, economy in a joke or a 30-second video, rhyme in a rhymed poem.
 
-At most two rounds. Then tell the user what still looks machine-made. Never promise that a piece will pass as human or beat a detector.
+One round, two at most. Then tell the user what still looks machine-made. Never promise that a piece will pass as human or beat a detector.

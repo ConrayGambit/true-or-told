@@ -43,8 +43,8 @@ The humanizer project is itself based on ["Signs of AI writing"](https://en.wiki
 |---|---|
 | Edgar Allan Poe, [The Philosophy of Composition](https://etc.usf.edu/lit2go/147/the-works-of-edgar-allan-poe/5371/the-philosophy-of-composition) (1846) | In full |
 | Sindiwe Magona, ["Clawing at Stones"](https://johannesburgreviewofbooks.com/2023/08/17/i-write-to-leave-footsteps-an-excerpt-from-i-write-the-yawning-void-selected-essays-of-sindiwe-magona/), from *I Write the Yawning Void* (Wits University Press, 2023) | Excerpt in full |
-| Aristotle, [Poetics](https://www.gutenberg.org/ebooks/1974), translated by S. H. Butcher | Most chapters |
-| E. M. Forster, [Aspects of the Novel](https://www.gutenberg.org/ebooks/70492) | Summaries |
+| Aristotle, [Poetics](https://www.gutenberg.org/ebooks/1974), translated by S. H. Butcher | In full, over two sittings |
+| E. M. Forster, [Aspects of the Novel](https://www.gutenberg.org/ebooks/70492) | The chapters on story, people, plot, and pattern and rhythm |
 | Ursula K. Le Guin, *Steering the Craft*; Renni Browne and Dave King, *Self-Editing for Fiction Writers*; Jack Hart, *Storycraft* | Reviews, interviews and contents lists |
 | Robert McKee, *Story*; John Truby, *The Anatomy of Story*; Stephen King, *On Writing*; Anne Lamott, *Bird by Bird*; William Zinsser, *On Writing Well*; Steven Pinker, *The Sense of Style* | General knowledge only |
 
@@ -60,6 +60,9 @@ The humanizer project is itself based on ["Signs of AI writing"](https://en.wiki
 
 - Waratah facts: [Mike Dash](https://aforteantinthearchives.wordpress.com/2009/07/08/waratah-a-fresh-look-at-the-legend-of-the-bloody-swordsman/), quoting The Times of 17 December 1910; [State Library of South Australia](https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah); [Mail & Guardian](https://mg.co.za/?p=277586), 14 July 1999, and [3 May 2004](https://mg.co.za/?p=483060). The popular version is a summary of several websites.
 - Human comparison pieces: Edward Thomas, "A Gentleman" (1917), and Stephen Leacock, "A Christmas Letter" (1910), from Project Gutenberg.
+- Maya Fowler, "Tortoise Finds His House", [African Storybook](https://africanstorybook.org) (CC BY), from the [global-asp/asp-source](https://github.com/global-asp/asp-source) repository. Used as a human comparison piece.
+- Two stories by unnamed Reddit writers, from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts). Used for comparison only, not copied here.
+- Woltemade facts: [Wikipedia](https://en.wikipedia.org/wiki/Wolraad_Woltemade).
 
 ## Something missing or wrong?
 

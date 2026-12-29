@@ -4,15 +4,15 @@ Ideas are put in our own words. Each entry says how it was used, so nobody mista
 
 ## Read in full
 - Edgar Allan Poe, *The Philosophy of Composition* (1846): effect and ending first, a repeated line that changes meaning, contrast, meaning kept under the surface. We do not follow his claim about the most poetic subject.
+- Aristotle, *Poetics*, S. H. Butcher translation (Project Gutenberg 1974), in two sittings: one action rather than one life, turn and discovery, consistent inconsistency, believable impossibilities, seeing the scene, judging a line by who says it and why.
 - Sindiwe Magona, "Clawing at Stones", excerpt from *I Write the Yawning Void* (Wits University Press, 2023), in the Johannesburg Review of Books: call and answer, an involved audience, one story many tellers.
 - Video transcripts: Kallaway (four videos on story, mistakes, attention and a viral breakdown), Johnny Harris interviewed by David Perell, Jenny Hoyos interviewed by Jay Clouse, Max McCoy on small stories, and a Hindi guide to story, light and shots by Creative Mind.
 
 ## Read in part
-- Aristotle, *Poetics*, S. H. Butcher translation (Project Gutenberg 1974): most chapters. One action rather than one life, turn and discovery, consistent inconsistency, believable impossibilities, seeing the scene.
+- E. M. Forster, *Aspects of the Novel* (1927, Project Gutenberg 70492): the chapters on story, people, plot, and pattern and rhythm. Not the introduction, fantasy, prophecy or conclusion. Curiosity against "why?", flat and round people, loose ends, endings that go stiff, the price of a strict pattern, and things that return changed.
 - The Sepia project's README: shape before words, and the warning against over-tidy cause and effect, which it bases on the StoryScope study (arXiv 2604.03136). We read the README, not the study.
 
 ## Known from summaries, extracts or general knowledge
-- E. M. Forster, *Aspects of the Novel*: story against plot, flat and round characters.
 - Ursula K. Le Guin, *Steering the Craft*: sound, point of view, crowding and leaping.
 - Renni Browne and Dave King, *Self-Editing for Fiction Writers*.
 - Jack Hart, *Storycraft*. Robert McKee, *Story*. John Truby, *The Anatomy of Story*.
@@ -28,7 +28,7 @@ Ideas are put in our own words. Each entry says how it was used, so nobody mista
 Pattern list adapted from blader/humanizer (MIT), itself based on Wikipedia's "Signs of AI writing". See CREDITS.md in the repository.
 
 ## Our own tests
-`forms.md` and `cold-read.md` come from general craft knowledge and from the blind test in `tests/`, run on 29 December 2026 with AI writers and AI reviewers.
+`forms.md` and `cold-read.md` come from general craft knowledge and from the blind tests in `tests/`, run on 29 December 2026 with AI writers and AI reviewers.
 
 ## Adding a source
 1. Read it. Say honestly whether it was read in full, in part or through a summary.

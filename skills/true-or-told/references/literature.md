@@ -12,7 +12,8 @@ The page can live inside a mind, slow time and let the reader build the picture.
 
 ## Characters
 - For each main one: want, need, fear, secret, contradiction, and how they speak.
-- Rounded characters can surprise us and still be believed. Simple ones are fine in small parts.
+- Rounded characters can surprise us and still be believed. If they never surprise, they are flat. If the surprise does not convince, they are flat and pretending.
+- Flat characters fit in one sentence. They are easy to remember and best when comic. A serious one who repeats the same note soon bores.
 - If someone is inconsistent, make them consistently inconsistent.
 - The villain thinks they are right.
 - Reveal character by what people choose and avoid, not by description.
@@ -20,7 +21,8 @@ The page can live inside a mind, slow time and let the reader build the picture.
 
 ## Point of view and tense
 - First person: close, biased. Third person close: flexible, the safe default. All-knowing: wide, needs a strong voice. Second person: rare, best short.
-- One head per scene. Change only at a break and on purpose.
+- One head per scene is the safe default. A strong voice may move between heads if the reader never stops to notice.
+- Do not step out to discuss your own characters. A view of the world is welcome, gossip about the cast is not.
 - Pick past or present tense and hold it.
 
 ## Opening
@@ -32,14 +34,25 @@ Raise the question within the first few lines. A slow, pleasant start still need
 - Enter late, leave early.
 - Follow a big scene with a short reaction: feeling, thought, new decision.
 - Crowd the page where it matters. Leap over what does not.
+- Plain words, with a few surprising ones. Too many comparisons make a riddle.
 - Keep fine writing for the quiet places. In action and strong feeling, plain words.
 - End a chapter on a question, a choice or a changed situation. Not always a cliffhanger.
 - A believable impossibility beats an unbelievable coincidence.
+
+## Let life in
+A plot that uses everything feels built. In anything longer than a joke or a folk tale:
+- Introduce someone or something with promise, and let it lead nowhere. Do not hint which one it is.
+- "And then" keeps people curious. "Why?" makes them think. A story needs both, not "why" in every line.
+- Something that returns should change, and be forgotten for long stretches between. If it turns up whenever its owner does, it is a label.
+- Do not bend a person to serve the plot. If they would not do it, change the plot.
+- Most long stories go stiff at the end, when everyone is marched in to be tidied up. Finish the main question, then let the rest stay as open as it was.
+- You may hide a change of heart to save a surprise. Not when the narrator has promised to tell all.
 
 ## Dialogue
 - People rarely say exactly what they mean. Write what they avoid.
 - "Said" and "asked". Small actions can replace the tag.
 - Do not explain the feeling after a line that already shows it.
+- Judge a line by who says it, to whom and why. A dull or wrong line can be right for that person.
 - No speeches telling both people what they already know.
 - Dialect lightly: word order and word choice, not odd spelling. Words from another language need no italics or instant translation if the scene makes them clear.
 
@@ -74,10 +87,21 @@ Raise the question within the first few lines. A slow, pleasant start still need
 
 Follow the publisher's or contest's own limits when they exist.
 
+## Children's stories
+- One clear problem a child knows: lost, left out, scared, not listened to.
+- A refrain they can say with you. Change it once, where it counts.
+- Sounds, noises and actions they can perform. Read it aloud to find them.
+- Each page turn asks a small question.
+- Let them work out the answer just before the character does.
+- One or two unusual words are a treat. A lovely idea they cannot picture is not.
+
 ## Long work
 - Keep a story file: characters, timeline, places, rules, planted clues, phrases already used, voice sample.
 - Read it before each chapter and update it after. Never rely on memory for names, ages or dates.
 - Work chapter by chapter with the user. Do not deliver a whole novel unread.
+
+- Starting in the middle: a reader new to the book should follow who wants what within a page. Bring in few names at a time. Recap by having it matter now, not by explaining.
+- Chapters next to each other should not end the same way.
 
 ## Edit in this order
 1. Story: does each scene earn its place?

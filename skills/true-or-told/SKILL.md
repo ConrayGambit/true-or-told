@@ -37,7 +37,7 @@ Before any writing, in one message where possible. Never more than three questio
 - True, partly true or legend, when some of it is doubtful: when does the audience learn what is proven? During the story, at the end, or in the description or notes?
 - Otherwise, leave it out.
 
-If the first answer is not known yet, ask 1 and 2, then 3 only if it is needed. If nobody can answer, treat it as non-fiction, say so, and continue.
+If the first answer is not known yet, ask 1 and 2, then 3 only if it is needed. If the brief already says, use that. If nobody can answer, treat it as non-fiction, say so, and continue.
 
 For fiction, add one line, not a question: "I'll keep the plot natural, with one or two loose ends. Say tighter or looser to change that." Use the setting from section 5.
 
@@ -69,6 +69,7 @@ Make this **before the script or draft** for everything except pure fiction. Do 
 - Write from the list. A claim stays a claim in the script: "he said he asked them", not "he asked them".
 - The narrator's own opinions and comparisons are not evidence. Make them sound like opinions.
 - After writing, check every line and picture against the list again.
+- If a file must hold only the finished piece, put the list, your choices and the weak points in your message instead.
 
 | Piece | Show the user |
 |---|---|
@@ -98,8 +99,8 @@ If no angle would hold a stranger for ten seconds or one page, say so and sugges
 
 | Setting | Meaning | Default for |
 |---|---|---|
-| Tight | Everything pays off | Shorts, ads, crime plots, young children |
-| Natural | The main line holds, one or two loose ends stay | Most short stories, novels, memoir |
+| Tight | Everything planted pays off | Shorts, ads, crime plots, young children |
+| Natural | What decides the ending is planted. Other people and things may lead nowhere | Most short stories, novels, memoir |
 | Loose | Mood and character lead, some questions stay open | Literary work, some horror |
 
 - For long fiction, write one key moment both ways, tighter and looser, and let the user choose by reading.
@@ -136,7 +137,7 @@ Not every rule suits every piece. If short of room, these matter most:
 - **Ask again.** When one question is answered, open another, until the end.
 - **Let them guess.** Give clear facts that bring people near the answer. The best turn surprises, then feels bound to have happened.
 - **Turn and discovery together.** Strongest when events flip at the moment someone learns the truth, and it comes from the events, not from a token or a stranger with news.
-- **Plant and pay.** What decides the ending appears early.
+- **Plant and pay.** What decides the ending appears early. That is one or two things. How much else pays off depends on the tightness setting.
 - **Show the moment.** Cover the dull parts quickly.
 - **Exact small details**, chosen by who is looking.
 - **Do not explain the meaning.** Leave it under the surface, but make sure an ordinary reader can follow what happened.
@@ -145,11 +146,13 @@ Not every rule suits every piece. If short of room, these matter most:
 
 ## 7. Write
 
-Follow the reference file for the form. For long work, get approval on a sample before going on. If nobody can answer, finish one complete piece, list the choices you made, and stop there.
+Read the sign list in `references/cold-read.md` before drafting. Avoiding those habits while writing works better than cutting them later.
+
+Follow the reference file for the form. For long work, get approval on a sample before going on. If nobody can answer: for a clear brief, finish what was asked and list the choices you made. For an open-ended long work, finish one complete part and stop.
 
 ## 8. Humanise and cold read
 
-Run `references/humanise.md` on every draft, title, caption and description. Then run `references/cold-read.md`: one reader looks for machine habits, another judges which version is better. Keep only changes that pass both.
+Run `references/humanise.md` on every draft, title, caption and description. Then run `references/cold-read.md`: one reader looks for machine habits, another picks the better version. With no second reader, make only the safe changes it lists.
 
 ## 9. Check
 
