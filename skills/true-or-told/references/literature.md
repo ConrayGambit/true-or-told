@@ -7,7 +7,7 @@ The page can live inside a mind, slow time and let the reader build the picture.
 2. Theme as a question, not a lesson.
 3. Main characters.
 4. Structure, with the ending.
-5. Scene or chapter list, one line each. Check the main line for cause. Mark one or two places where life stays loose.
+5. Scene or chapter list, one line each. Check the main line for cause. For natural or loose settings, mark where life stays loose.
 6. A sample page in the chosen voice. Get approval before drafting more.
 
 ## Characters
@@ -22,6 +22,9 @@ The page can live inside a mind, slow time and let the reader build the picture.
 - First person: close, biased. Third person close: flexible, the safe default. All-knowing: wide, needs a strong voice. Second person: rare, best short.
 - One head per scene. Change only at a break and on purpose.
 - Pick past or present tense and hold it.
+
+## Opening
+Raise the question within the first few lines. A slow, pleasant start still needs one thing out of place.
 
 ## Scenes
 - Each has a goal, a snag and a change. If nothing changes, cut it or fold it into another.
@@ -79,7 +82,7 @@ Follow the publisher's or contest's own limits when they exist.
 1. Story: does each scene earn its place?
 2. Characters: do their choices make sense?
 3. Scenes: too much telling, too long, out of proportion?
-4. Too tidy? Loosen something.
+4. Does the tightness match the setting?
 5. Dialogue and voice: read aloud.
 6. Sentences: weak adverbs, repeated points, throat-clearing.
 7. `humanise.md`, then spelling and consistency.

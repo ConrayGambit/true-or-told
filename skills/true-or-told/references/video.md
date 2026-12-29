@@ -1,6 +1,6 @@
 # Video
 
-Write the last line, then the first line, then the middle.
+Make the truth list first, unless it is pure fiction. Then write the last line, the first line and the middle.
 
 ## Idea test
 - Could many people care? Link a narrow topic to something widely known.
@@ -31,6 +31,7 @@ A sharp line, question, joke, reveal, or a reference fans will quote. End right 
 
 ## Starting a conversation in the comments
 - Leave a real point to argue about: a choice, a ranking, a surprising but supported claim, a detail fans will spot.
+- The well-known version that turns out to be wrong is often the best hook or turn.
 - Non-fiction: a doubtful claim stays only with its owner named, and the doubt stated if it matters. A false statement is never presented as fact.
 - Fiction: unreliable narrators, hidden clues, side mysteries and wrong assumptions are all welcome.
 
@@ -72,7 +73,7 @@ First frame clear with the sound off? Each picture shows what is said? A last li
 After posting, look at where people leave and change that moment next time.
 
 ## Lengths
-About 150 spoken words a minute. Starting points only; the channel's own results come first.
+About 150 spoken words a minute, plus pauses. Count the words before showing the script. Starting points only; the channel's own results come first.
 
 | Format | Shape | Length | Words |
 |---|---|---|---|

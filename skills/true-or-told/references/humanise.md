@@ -8,6 +8,7 @@ Fix this first. Changing words cannot rescue a machine-made shape.
 - Every event neatly causing the next.
 - Feelings shown only as hearts pounding and breath catching.
 - Endings where everyone has grown and accepted things.
+- The opposite habit: every piece ending on one quiet, unexplained picture.
 - Every paragraph built the same way, or every scene the same length.
 - No real places, prices, songs or names.
 

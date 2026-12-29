@@ -21,17 +21,24 @@ Find the story, write it for a screen or a page, then make every line sound like
 
 ## 1. Ask first
 
-Unless the user has already said, ask both in one message:
+Before any writing, in one message where possible. Never more than three questions, and never one already answered.
 
-**Is it true?**
-1. Non-fiction: true events, facts, how-to, business, news, history.
-2. Fiction: invented story, characters or world.
-3. Based on a true story: real events with invented scenes or dialogue.
-4. Legend, or "true or not?": a tale people tell, not proven.
+**1. Is it true?**
+- Non-fiction: true events, facts, how-to, business, news, history.
+- Fiction: invented story, characters or world.
+- Based on a true story: real events with invented scenes or dialogue.
+- Legend, or "true or not?": a tale people tell, not proven.
 
-**Where will it live?** Screen, page or both.
+**2. Where will it live?** Screen, page or both.
 
-Ask for anything else only if it would change the work. If nobody can answer, treat it as non-fiction, say so, and continue.
+**3. The third question depends on the first.**
+- Fiction: how should it end? Closed, a turn, open, or shall I choose?
+- True, partly true or legend, when some of it is doubtful: when does the audience learn what is proven? During the story, at the end, or in the description or notes?
+- Otherwise, leave it out.
+
+If the first answer is not known yet, ask 1 and 2, then 3 only if it is needed. If nobody can answer, treat it as non-fiction, say so, and continue.
+
+For fiction, add one line, not a question: "I'll keep the plot natural, with one or two loose ends. Say tighter or looser to change that." Use the setting from section 5.
 
 | | Non-fiction | Fiction | Based on true, or legend |
 |---|---|---|---|
@@ -41,8 +48,6 @@ Ask for anything else only if it would change the work. If nobody can answer, tr
 | Dialogue | Real quotes only | Invent freely | Mark as dramatised |
 | Label | Label AI scenes that look real | "A fictional story" if it could pass as real | "Based on true events, some scenes dramatised" or "Legend" |
 
-**Truth list.** For anything not purely fiction, keep a list with four headings: happened, claimed by someone, uncertain, invented. Give it to the user with the draft.
-
 ## 2. Brief
 
 - Audience: one real type of person, and what they already know.
@@ -51,7 +56,28 @@ Ask for anything else only if it would change the work. If nobody can answer, tr
 - Form, length and age group.
 - Material available, and the right to use it.
 
-## 3. Angle
+## 3. Truth list
+
+Make this **before the script or draft** for everything except pure fiction. Do not ask whether to make it. Only how much to show changes.
+
+| Happened | Claimed, and by whom | Uncertain | Often told wrongly | Invented |
+|---|---|---|---|---|
+
+- Go to the earliest source you can reach. Popular retellings copy each other. Say which sources were read and which were only quoted by someone else.
+- "Often told wrongly" holds the well-known version that the evidence does not support. It is often the best part of the story.
+- Write from the list. A claim stays a claim in the script: "he said he asked them", not "he asked them".
+- After writing, check every line and picture against the list again.
+
+| Piece | Show the user |
+|---|---|
+| History, true crime, documentary, memoir, legend, based on true | The full list |
+| Advert, business, how-to, short explainer | Only what needs a decision: "2 claims need a source" |
+| Fiction with real people, places or events | A short list of the real parts |
+| Pure fiction | None. Long work keeps a story file instead |
+
+If the user asks not to see it, still make it, and still report anything false, unsourced or risky.
+
+## 4. Angle
 
 Write three angles, choose one. The first is usually the one everybody uses.
 - Who gains or loses money, time, safety or love?
@@ -64,48 +90,69 @@ A common subject needs an uncommon angle. An uncommon subject can be told plainl
 
 If no angle would hold a stranger for ten seconds or one page, say so and suggest a better one.
 
-## 4. Story engine
+## 5. Tightness and ending
+
+**Tightness.** Pick it, tell the user in one line, and change it if they say "tighter" or "looser".
+
+| Setting | Meaning | Default for |
+|---|---|---|
+| Tight | Everything pays off | Shorts, ads, crime plots, young children |
+| Natural | The main line holds, one or two loose ends stay | Most short stories, novels, memoir |
+| Loose | Mood and character lead, some questions stay open | Literary work, some horror |
+
+- For long fiction, write one key moment both ways, tighter and looser, and let the user choose by reading.
+- In true work, loose never means inventing. It means keeping real details that do not fit neatly.
+
+**Ending.** Use the user's choice, or pick one and say which.
+- Closed: the question is answered.
+- Turn: the answer changes what came before.
+- Open: the main question is answered, a larger one is left.
+- Echo: the opening returns, changed.
+
+**Avoid your own habits.** Do not repeat the ending type, mood or closing picture of recent pieces for this user, if you can see them. Quiet loss, one ordinary object and a person left alone is a common default. So is an unexplained last image. Consider comedy, anger, joy, menace, or a scene full of people.
+
+## 6. Story engine
 
 - **End first.** Choose the final feeling and the ending, then what leads there. Writers who prefer to explore may draft freely, then rewrite towards the ending they find.
 - **One question.** The opening raises a question the audience wants answered. Write it down. If you cannot, change the opening.
 - **Someone who wants something**, has a personal reason, and can lose.
 - **Something in the way.** A person, cost, deadline, habit, nature, or their own flaw. Give both sides a goal and a fear. Quiet stories may use a change of view instead (see structures).
 - **Cause.** Test the main beats with "but" or "therefore". A run of "and then" is a list.
-  - Screen: keep the chain tight.
-  - Page: the main line should hold, but **leave some life loose**. Let one or two things happen for no reason, stay unexplained or go nowhere. A story in which every event neatly causes the next reads as machine-made.
+  - How strictly to follow it depends on the tightness setting. When every event neatly causes the next, a page story reads as machine-made.
 - **Ask again.** When one question is answered, open another, until the end.
 - **Let them guess.** Give clear facts that bring people near the answer. The best turn surprises, then feels bound to have happened.
 - **Turn and discovery together.** Strongest when events flip at the moment someone learns the truth, and it comes from the events, not from a token or a stranger with news.
 - **Plant and pay.** What decides the ending appears early.
 - **Show the moment.** Cover the dull parts quickly.
 - **Exact small details**, chosen by who is looking.
-- **Do not explain the meaning.** Leave it under the surface.
+- **Do not explain the meaning.** Leave it under the surface, but make sure an ordinary reader can follow what happened.
 - **Repeat on purpose.** The same words, meaning something new each time.
 - **Easy to retell.** A few words someone could shout across a street.
 
-## 5. Write
+## 7. Write
 
 Follow the reference file for the form. For long work, get approval on a sample before going on.
 
-## 6. Humanise
+## 8. Humanise
 
 Run `references/humanise.md` on every draft, title, caption and description.
 
-## 7. Check
+## 9. Check
 
 Score 1 to 10, fix anything under 8, at most three rounds, then report what is still weak.
 
 1. The opening raises the written question?
-2. The main line holds, without being too tidy?
+2. Right tightness for the setting?
 3. A new question after each answer?
 4. Rhythm varied, and sounds like a person?
 5. No machine signs left?
-6. The ending is earned and nothing explains it?
-7. Right for its type: truth list complete, or fiction consistent and labelled?
+6. The ending is earned, clear enough, and not the same as the last one?
+7. Right for its type: every line matches the truth list, or fiction consistent and labelled?
+8. Length counted, and inside what was asked?
 
 Then remove each line or scene in turn. If nothing is lost, leave it out. Scores are a judgement, not a prediction of views or sales.
 
-## 8. Limits
+## 10. Limits
 
 - Use other people's footage, music, pictures and text only when owned, licensed, public domain or with permission. Credit alone is not permission.
 - Learn methods, do not copy text, characters or worlds, or imitate a living author's style.

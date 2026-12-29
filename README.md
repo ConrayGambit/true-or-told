@@ -6,7 +6,9 @@ It asks one question first: **is this true, or is it told?** True stories, inven
 
 ## What it does
 
-- **Truth first.** For anything not purely fiction, you get a list of what happened, what someone claims, what is uncertain and what is invented.
+- **Truth first.** For anything not purely fiction, it makes a list before writing: what happened, what someone claims, what is uncertain, what is often told wrongly and what is invented. You see all of it, or only the problems, depending on the piece.
+- **Tight, natural or loose.** It picks how neat a plot should be and tells you. Say "tighter" or "looser" to change it.
+- **At most three questions** before it starts.
 - **One story, page to screen and back.** See [The Green Cup](examples/the-green-cup.md), written both ways.
 - **Humaniser built in.** It fixes the shape of a story before the words, then removes the usual machine signs.
 - **Southern African storytelling.** Call and answer, returning song, openings and closes, and how to credit and ask permission. This part needs contributors.
@@ -27,7 +29,7 @@ It asks one question first: **is this true, or is it told?** True stories, inven
 
 ## Status
 
-Version 0.1. One worked example, no benchmark yet. Test results, good or bad, are welcome.
+Version 0.2. Changed after a first test by its author. One worked example, no independent test yet. Test results, good or bad, are welcome.
 
 ## Help wanted
 
