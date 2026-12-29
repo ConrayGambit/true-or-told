@@ -2,7 +2,7 @@
 
 **A storytelling skill for the screen and the page.** It starts with one question: is this true, or is it told?
 
-[![Version 0.5.1](https://img.shields.io/badge/version-0.5.1-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
+[![Version 0.5.2](https://img.shields.io/badge/version-0.5.2-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
 
 For Claude and other AI agents that read `SKILL.md`. Use it for Shorts, documentaries, ads, short stories, novels, memoirs, poems, radio, comedy and children's books.
 
@@ -38,18 +38,27 @@ To update, download again and replace the folder.
 
 ## Does it work?
 
-Partly, and we publish the evidence. [All tests](tests/README.md).
+Partly. Here is the short version, with and without the skill. [All scores, costs and data](SCORES.md).
 
-- **Fiction:** better. Both blind readers preferred the skill's version in seven of eight pieces since 0.4.
-- **True stories:** level at best, two losses and four draws. Its facts were more careful.
-- **Looking AI-made:** not solved for invented pieces, which still score about 85 to 90 out of 100. Pieces made from a person's own account scored 10 to 14. If sounding human matters, start with your own words.
-- **Behaviour:** 17 of 18 test requests handled well.
-- **Limits:** all writers and reviewers so far were AI, with one attempt per piece. A test with people is the next step to [version 1.0](ROADMAP.md).
+| Since version 0.4 | With | Without |
+|---|---|---|
+| Fiction, reader votes | **14 of 16** | 2 of 16 |
+| Fiction, quality of 10 | **8.4** | 7.8 |
+| True stories, reader votes | 3 of 8 | **5 of 8** |
+| Followed the rules for 18 requests, two markers | **36 of 36** | 26 of 36 |
+| First reply found more useful | 10 of 36 | **21 of 36** |
+| AI look of invented pieces, lower is better | **81** | 85 |
+
+- **Use it for** fiction, and when you want careful, predictable answers.
+- **Do not use it** to pass as human. Its invented pieces still look AI-made. Pieces built from a person's own account scored about 12, close to human writing at about 7.
+- **Weak spots:** true stories, and it asks questions where people may want a finished piece.
+- **Limits:** every writer and scorer so far was AI, with one attempt per piece. A test with people comes next. [You can help](SCORES.md#where-it-needs-help).
 
 ## Project pages
 
 | Page | What is in it |
 |---|---|
+| [Scores](SCORES.md) | Is it worth using? Every score, what it costs, where help is needed |
 | [Version history](CHANGELOG.md) | What changed and why |
 | [Roadmap](ROADMAP.md) | The finish line for 1.0, known problems, proposals |
 | [Credits and sources](CREDITS.md) | Every person, video, book and repository used |

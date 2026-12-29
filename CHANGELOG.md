@@ -2,6 +2,16 @@
 
 Newest first. Each version is also a tag in this repository.
 
+## 0.5.2 (29 December 2026)
+
+No change to the skill itself.
+
+- [SCORES.md](SCORES.md): is it worth using, every score, what it costs, and where help is needed.
+- All single scores, votes and marks as data files, with a small program that rebuilds the tables.
+- The 18 requests were also answered without the skill and marked blind. The skill follows its rules better, but its first replies were found less useful.
+- Contribution guide rewritten around testing.
+- Corrected: invented pieces scored 75 to 91 for AI look since 0.4, not "85 to 90".
+
 ## 0.5.1 (29 December 2026)
 
 - Video guidance extended from four more videos on [Kallaway's channel](https://youtube.com/@kallawaymarketing): the lines right after the opening, plain stakes, linking one question to the next, and selling or teaching.

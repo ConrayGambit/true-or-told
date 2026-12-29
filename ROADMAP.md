@@ -8,11 +8,11 @@ Version 1.0 is done when all five are true. Nothing more is added before then.
 
 | # | Goal | Now |
 |---|---|---|
-| 1 | **It behaves.** Passes a fixed list of requests | 17 of 18. The last one is repaired and waits for a re-run |
+| 1 | **It behaves.** Passes a fixed list of requests | Yes in a blind marking, 36 of 36 marks. Our own stricter marking failed one of 18, since repaired and waiting for a re-run |
 | 2 | **It beats no skill.** Blind readers prefer it in at least two of three pieces | Fiction: yes, 7 of 8. True stories: level at best |
 | 3 | **It stays truthful.** No invented facts in true stories | None found so far |
 | 4 | **People agree.** Five people read pairs blind, and most prefer the skill's | Not started |
-| 5 | **The repo is clean.** Installs as described, and every claim matches the results | Reviewed and repaired in 0.5.0 |
+| 5 | **The repo is clean.** Installs as described, and every claim matches the results | Reviewed and repaired in 0.5.0. Scores and data published in 0.5.2 |
 
 **Steps left:** the test with five people, one repair round if it shows a real fault, then 1.0.
 
@@ -22,12 +22,13 @@ Not needed for 1.0: looking fully human, and the parked languages below. After 1
 
 | # | Problem | Status |
 |---|---|---|
-| 1 | Invented stories and scripts still look machine-made, about 85 to 90 out of 100 | Accepted limit, published openly. A person's own words bring it down to between 10 and 14 |
+| 1 | Invented stories and scripts still look machine-made, 75 to 91 out of 100 | Accepted limit, published openly. A person's own words bring it down to between 10 and 14 |
 | 2 | True stories are not better than without the skill | Partly repaired in 0.5.0. The human test decides |
-| 3 | Every test writer, reviewer and marker so far is an AI | Next step |
-| 4 | The last small wording changes in 0.5.0 and the video lines in 0.5.1 are untested | Covered by the re-run before 1.0 |
-| 5 | Several books are known only from summaries | Listed honestly in the sources |
-| 6 | A whole novel has never been tested | After 1.0 |
+| 3 | First replies ask questions where people may prefer a finished piece. Found more useful in 10 of 36 marks, against 21 without the skill | For the repair round before 1.0 |
+| 4 | Every test writer, reviewer and marker so far is an AI | Next step |
+| 5 | The last small wording changes in 0.5.0 and the video lines in 0.5.1 are untested | Covered by the re-run before 1.0 |
+| 6 | Several books are known only from summaries | Listed honestly in the sources |
+| 7 | A whole novel has never been tested | After 1.0 |
 
 ## Parked
 

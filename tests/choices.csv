@@ -1,0 +1,29 @@
+test,version,round,piece,kind,reader,chose
+2,0.4 draft,1,Short story,fiction,reader q1,with skill
+2,0.4 draft,1,Novel chapters,fiction,reader q1,without skill
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,reader q1,without skill
+2,0.4 draft,1,Poem,fiction,reader q1,with skill
+2,0.4 draft,1,Children's story,fiction,reader q1,with skill
+2,0.4 draft,1,Funny Short,fiction,reader q1,with skill
+2,0.4 draft,1,Short story,fiction,reader q2,with skill
+2,0.4 draft,1,Novel chapters,fiction,reader q2,without skill
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,reader q2,without skill
+2,0.4 draft,1,Poem,fiction,reader q2,with skill
+2,0.4 draft,1,Children's story,fiction,reader q2,with skill
+2,0.4 draft,1,Funny Short,fiction,reader q2,with skill
+2,0.4.0,2,Novel chapters,fiction,reader q1,with skill
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,reader q1,with skill
+2,0.4.0,2,Novel chapters,fiction,reader q2,with skill
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,reader q2,without skill
+3,0.4.0,1,Crime story,fiction,reader q1,with skill
+3,0.4.0,1,"True Short, 50 s",true,reader q1,without skill
+3,0.4.0,1,Memoir,own words,reader q1,without skill
+3,0.4.0,1,Romantic comedy scene,fiction,reader q1,with skill
+3,0.4.0,1,Crime story,fiction,reader q2,with skill
+3,0.4.0,1,"True Short, 50 s",true,reader q2,with skill
+3,0.4.0,1,Memoir,own words,reader q2,without skill
+3,0.4.0,1,Romantic comedy scene,fiction,reader q2,with skill
+3,0.5 draft,2,Family story,own words,reader q1,with skill
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,reader q1,without skill
+3,0.5 draft,2,Family story,own words,reader q2,without skill
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,reader q2,with skill

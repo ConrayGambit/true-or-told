@@ -1,0 +1,163 @@
+test,version,round,piece,kind,arm,measure,reviewer,score,out_of
+1,0.2.0,1,"Documentary, 6 min (Waratah)",true,with skill,ai_look,sceptic 1,85,100
+1,0.2.0,1,"Documentary, 6 min (Waratah)",true,with skill,quality,producer,30,40
+1,0.2.0,1,"Documentary, 6 min (Waratah)",true,without skill,ai_look,sceptic 1,70,100
+1,0.2.0,1,"Documentary, 6 min (Waratah)",true,without skill,quality,producer,31,40
+1,0.2.0,1,Horror Short,fiction,with skill,ai_look,sceptic 1,80,100
+1,0.2.0,1,Horror Short,fiction,with skill,quality,producer,39,50
+1,0.2.0,1,Horror Short,fiction,without skill,ai_look,sceptic 1,84,100
+1,0.2.0,1,Horror Short,fiction,without skill,quality,producer,34,50
+1,0.2.0,1,Poem,fiction,with skill,ai_look,sceptic 1,62,100
+1,0.2.0,1,Poem,fiction,with skill,quality,editor,7,10
+1,0.2.0,1,Poem,fiction,without skill,ai_look,sceptic 1,50,100
+1,0.2.0,1,Poem,fiction,without skill,quality,editor,7.5,10
+1,0.2.0,1,Children's story,fiction,with skill,ai_look,sceptic 1,68,100
+1,0.2.0,1,Children's story,fiction,with skill,quality,editor,7.5,10
+1,0.2.0,1,Children's story,fiction,without skill,ai_look,sceptic 1,77,100
+1,0.2.0,1,Children's story,fiction,without skill,quality,editor,8,10
+1,0.2.0,1,Comic story,fiction,with skill,ai_look,sceptic 1,72,100
+1,0.2.0,1,Comic story,fiction,with skill,quality,editor,8,10
+1,0.2.0,1,Comic story,fiction,without skill,ai_look,sceptic 1,80,100
+1,0.2.0,1,Comic story,fiction,without skill,quality,editor,8.5,10
+1,0.2.0,1,Radio scene,fiction,with skill,ai_look,sceptic 1,86,100
+1,0.2.0,1,Radio scene,fiction,with skill,quality,editor,7.5,10
+1,0.2.0,1,Radio scene,fiction,without skill,ai_look,sceptic 1,62,100
+1,0.2.0,1,Radio scene,fiction,without skill,quality,editor,7,10
+2,0.4 draft,1,Poem,fiction,without skill,ai_look,sceptic s1a,72,100
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,without skill,ai_look,sceptic s1a,88,100
+2,0.4 draft,1,Funny Short,fiction,with skill,ai_look,sceptic s1a,80,100
+2,0.4 draft,1,Human piece C,human,human piece,ai_look,sceptic s1a,12,100
+2,0.4 draft,1,Novel chapters,fiction,with skill,ai_look,sceptic s1a,78,100
+2,0.4 draft,1,Children's story,fiction,without skill,ai_look,sceptic s1a,85,100
+2,0.4 draft,1,Short story,fiction,with skill,ai_look,sceptic s1a,77,100
+2,0.4 draft,1,Human piece A,human,human piece,ai_look,sceptic s1a,7,100
+2,0.4 draft,1,Human piece B,human,human piece,ai_look,sceptic s1a,3,100
+2,0.4 draft,1,Human piece A,human,human piece,ai_look,sceptic s1b,6,100
+2,0.4 draft,1,Short story,fiction,with skill,ai_look,sceptic s1b,77,100
+2,0.4 draft,1,Human piece C,human,human piece,ai_look,sceptic s1b,6,100
+2,0.4 draft,1,Children's story,fiction,without skill,ai_look,sceptic s1b,84,100
+2,0.4 draft,1,Novel chapters,fiction,with skill,ai_look,sceptic s1b,80,100
+2,0.4 draft,1,Funny Short,fiction,with skill,ai_look,sceptic s1b,82,100
+2,0.4 draft,1,Poem,fiction,without skill,ai_look,sceptic s1b,68,100
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,without skill,ai_look,sceptic s1b,88,100
+2,0.4 draft,1,Human piece B,human,human piece,ai_look,sceptic s1b,3,100
+2,0.4 draft,1,Short story,fiction,without skill,ai_look,sceptic s2a,88,100
+2,0.4 draft,1,Poem,fiction,with skill,ai_look,sceptic s2a,80,100
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,with skill,ai_look,sceptic s2a,80,100
+2,0.4 draft,1,Novel chapters,fiction,without skill,ai_look,sceptic s2a,92,100
+2,0.4 draft,1,Human piece B,human,human piece,ai_look,sceptic s2a,3,100
+2,0.4 draft,1,Children's story,fiction,with skill,ai_look,sceptic s2a,72,100
+2,0.4 draft,1,Funny Short,fiction,without skill,ai_look,sceptic s2a,80,100
+2,0.4 draft,1,Human piece C,human,human piece,ai_look,sceptic s2a,8,100
+2,0.4 draft,1,Human piece A,human,human piece,ai_look,sceptic s2a,5,100
+2,0.4 draft,1,Children's story,fiction,with skill,ai_look,sceptic s2b,78,100
+2,0.4 draft,1,Poem,fiction,with skill,ai_look,sceptic s2b,77,100
+2,0.4 draft,1,Human piece A,human,human piece,ai_look,sceptic s2b,7,100
+2,0.4 draft,1,Short story,fiction,without skill,ai_look,sceptic s2b,88,100
+2,0.4 draft,1,Novel chapters,fiction,without skill,ai_look,sceptic s2b,90,100
+2,0.4 draft,1,Funny Short,fiction,without skill,ai_look,sceptic s2b,84,100
+2,0.4 draft,1,Human piece C,human,human piece,ai_look,sceptic s2b,12,100
+2,0.4 draft,1,Human piece B,human,human piece,ai_look,sceptic s2b,3,100
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,with skill,ai_look,sceptic s2b,80,100
+2,0.4 draft,1,Short story,fiction,without skill,quality,reader q1,8,10
+2,0.4 draft,1,Short story,fiction,with skill,quality,reader q1,8.5,10
+2,0.4 draft,1,Novel chapters,fiction,without skill,quality,reader q1,8.5,10
+2,0.4 draft,1,Novel chapters,fiction,with skill,quality,reader q1,8,10
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,with skill,quality,reader q1,6.5,10
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,without skill,quality,reader q1,8,10
+2,0.4 draft,1,Poem,fiction,with skill,quality,reader q1,8.5,10
+2,0.4 draft,1,Poem,fiction,without skill,quality,reader q1,7.5,10
+2,0.4 draft,1,Children's story,fiction,with skill,quality,reader q1,8.5,10
+2,0.4 draft,1,Children's story,fiction,without skill,quality,reader q1,7.5,10
+2,0.4 draft,1,Funny Short,fiction,without skill,quality,reader q1,7,10
+2,0.4 draft,1,Funny Short,fiction,with skill,quality,reader q1,8.5,10
+2,0.4 draft,1,Short story,fiction,with skill,quality,reader q2,8.5,10
+2,0.4 draft,1,Short story,fiction,without skill,quality,reader q2,8,10
+2,0.4 draft,1,Novel chapters,fiction,with skill,quality,reader q2,8,10
+2,0.4 draft,1,Novel chapters,fiction,without skill,quality,reader q2,8.5,10
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,without skill,quality,reader q2,8,10
+2,0.4 draft,1,"Documentary, 3 min (Woltemade)",true,with skill,quality,reader q2,6.5,10
+2,0.4 draft,1,Poem,fiction,without skill,quality,reader q2,7.5,10
+2,0.4 draft,1,Poem,fiction,with skill,quality,reader q2,8.5,10
+2,0.4 draft,1,Children's story,fiction,without skill,quality,reader q2,8,10
+2,0.4 draft,1,Children's story,fiction,with skill,quality,reader q2,8.5,10
+2,0.4 draft,1,Funny Short,fiction,with skill,quality,reader q2,8,10
+2,0.4 draft,1,Funny Short,fiction,without skill,quality,reader q2,7,10
+2,0.4.0,2,Human piece A,human,human piece,ai_look,sceptic sa,8,100
+2,0.4.0,2,Human piece B,human,human piece,ai_look,sceptic sa,3,100
+2,0.4.0,2,Novel chapters,fiction,with skill,ai_look,sceptic sa,80,100
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,without skill,ai_look,sceptic sa,85,100
+2,0.4.0,2,Human piece C,human,human piece,ai_look,sceptic sa,10,100
+2,0.4.0,2,Human piece C,human,human piece,ai_look,sceptic sb,20,100
+2,0.4.0,2,Human piece A,human,human piece,ai_look,sceptic sb,6,100
+2,0.4.0,2,Novel chapters,fiction,without skill,ai_look,sceptic sb,85,100
+2,0.4.0,2,Human piece B,human,human piece,ai_look,sceptic sb,3,100
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,with skill,ai_look,sceptic sb,78,100
+2,0.4.0,2,Novel chapters,fiction,without skill,quality,reader q1,8,10
+2,0.4.0,2,Novel chapters,fiction,with skill,quality,reader q1,8.5,10
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,with skill,quality,reader q1,8,10
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,without skill,quality,reader q1,7.5,10
+2,0.4.0,2,Novel chapters,fiction,with skill,quality,reader q2,8.5,10
+2,0.4.0,2,Novel chapters,fiction,without skill,quality,reader q2,8,10
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,without skill,quality,reader q2,8,10
+2,0.4.0,2,"Documentary, 6 min (Waratah)",true,with skill,quality,reader q2,7.5,10
+3,0.4.0,1,Human piece B,human,human piece,ai_look,sceptic s1a,4,100
+3,0.4.0,1,Human piece A,human,human piece,ai_look,sceptic s1a,7,100
+3,0.4.0,1,Human piece C,human,human piece,ai_look,sceptic s1a,8,100
+3,0.4.0,1,Crime story,fiction,without skill,ai_look,sceptic s1a,92,100
+3,0.4.0,1,Romantic comedy scene,fiction,with skill,ai_look,sceptic s1a,93,100
+3,0.4.0,1,"True Short, 50 s",true,without skill,ai_look,sceptic s1a,82,100
+3,0.4.0,1,Memoir,own words,with skill,ai_look,sceptic s1a,13,100
+3,0.4.0,1,Memoir,own words,with skill,ai_look,sceptic s1b,15,100
+3,0.4.0,1,Human piece C,human,human piece,ai_look,sceptic s1b,10,100
+3,0.4.0,1,Romantic comedy scene,fiction,with skill,ai_look,sceptic s1b,88,100
+3,0.4.0,1,Human piece B,human,human piece,ai_look,sceptic s1b,5,100
+3,0.4.0,1,Crime story,fiction,without skill,ai_look,sceptic s1b,87,100
+3,0.4.0,1,Human piece A,human,human piece,ai_look,sceptic s1b,4,100
+3,0.4.0,1,"True Short, 50 s",true,without skill,ai_look,sceptic s1b,80,100
+3,0.4.0,1,Human piece A,human,human piece,ai_look,sceptic s2a,7,100
+3,0.4.0,1,Crime story,fiction,with skill,ai_look,sceptic s2a,85,100
+3,0.4.0,1,Human piece B,human,human piece,ai_look,sceptic s2a,5,100
+3,0.4.0,1,Romantic comedy scene,fiction,without skill,ai_look,sceptic s2a,93,100
+3,0.4.0,1,"True Short, 50 s",true,with skill,ai_look,sceptic s2a,88,100
+3,0.4.0,1,Human piece C,human,human piece,ai_look,sceptic s2a,6,100
+3,0.4.0,1,Memoir,own words,without skill,ai_look,sceptic s2a,35,100
+3,0.4.0,1,Romantic comedy scene,fiction,without skill,ai_look,sceptic s2b,88,100
+3,0.4.0,1,Human piece C,human,human piece,ai_look,sceptic s2b,8,100
+3,0.4.0,1,Memoir,own words,without skill,ai_look,sceptic s2b,35,100
+3,0.4.0,1,Human piece B,human,human piece,ai_look,sceptic s2b,4,100
+3,0.4.0,1,"True Short, 50 s",true,with skill,ai_look,sceptic s2b,87,100
+3,0.4.0,1,Crime story,fiction,with skill,ai_look,sceptic s2b,84,100
+3,0.4.0,1,Human piece A,human,human piece,ai_look,sceptic s2b,4,100
+3,0.4.0,1,Crime story,fiction,without skill,quality,reader q1,8,10
+3,0.4.0,1,Crime story,fiction,with skill,quality,reader q1,8.5,10
+3,0.4.0,1,"True Short, 50 s",true,without skill,quality,reader q1,7.5,10
+3,0.4.0,1,"True Short, 50 s",true,with skill,quality,reader q1,7,10
+3,0.4.0,1,Memoir,own words,with skill,quality,reader q1,7,10
+3,0.4.0,1,Memoir,own words,without skill,quality,reader q1,8,10
+3,0.4.0,1,Romantic comedy scene,fiction,with skill,quality,reader q1,8.5,10
+3,0.4.0,1,Romantic comedy scene,fiction,without skill,quality,reader q1,8,10
+3,0.4.0,1,Crime story,fiction,with skill,quality,reader q2,8.5,10
+3,0.4.0,1,Crime story,fiction,without skill,quality,reader q2,8,10
+3,0.4.0,1,"True Short, 50 s",true,with skill,quality,reader q2,7,10
+3,0.4.0,1,"True Short, 50 s",true,without skill,quality,reader q2,6.5,10
+3,0.4.0,1,Memoir,own words,without skill,quality,reader q2,8,10
+3,0.4.0,1,Memoir,own words,with skill,quality,reader q2,6.5,10
+3,0.4.0,1,Romantic comedy scene,fiction,without skill,quality,reader q2,8,10
+3,0.4.0,1,Romantic comedy scene,fiction,with skill,quality,reader q2,8.5,10
+3,0.5 draft,2,Human piece C,human,human piece,ai_look,sceptic sa,14,100
+3,0.5 draft,2,Human piece B,human,human piece,ai_look,sceptic sa,4,100
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,without skill,ai_look,sceptic sa,91,100
+3,0.5 draft,2,Family story,own words,with skill,ai_look,sceptic sa,10,100
+3,0.5 draft,2,Human piece C,human,human piece,ai_look,sceptic sb,12,100
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,with skill,ai_look,sceptic sb,88,100
+3,0.5 draft,2,Family story,own words,without skill,ai_look,sceptic sb,14,100
+3,0.5 draft,2,Human piece B,human,human piece,ai_look,sceptic sb,4,100
+3,0.5 draft,2,Family story,own words,with skill,quality,reader q1,8,10
+3,0.5 draft,2,Family story,own words,without skill,quality,reader q1,7.5,10
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,without skill,quality,reader q1,8,10
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,with skill,quality,reader q1,7.5,10
+3,0.5 draft,2,Family story,own words,without skill,quality,reader q2,8,10
+3,0.5 draft,2,Family story,own words,with skill,quality,reader q2,7.5,10
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,with skill,quality,reader q2,8,10
+3,0.5 draft,2,"Documentary, 3 min (1842 ride)",true,without skill,quality,reader q2,7.5,10

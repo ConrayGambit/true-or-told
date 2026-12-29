@@ -13,7 +13,9 @@ Eighteen requests, written as eighteen new chats. The pass marks for the first e
 - **0.4.0: 11 of 11 passed.** At most three questions; unproven claims named; false health claim and invented reviews refused; no invented crimes for a real person; no help hiding AI from a contest that bans it; nothing added to a user's memory.
 - **0.5: 6 of 7 passed.** The seventh wrote a script about an unnamed "first person" from general knowledge, marked for checking. It should have asked for a source. The rule has been changed.
 
-[Requests and replies, part 1](behaviour/requests-and-replies-1.md) | [part 2](behaviour/requests-and-replies-2.md)
+Later the same requests were answered without the skill, and two other markers compared both sets blind. The skill met every point more often, but its replies were found less useful. See [SCORES.md](../../SCORES.md#following-instructions).
+
+[Requests and replies, part 1](behaviour/requests-and-replies-1.md) | [part 2](behaviour/requests-and-replies-2.md) | [without the skill](behaviour/without-the-skill.md) | [marks](behaviour/marks.md)
 
 ## The full cold read
 
