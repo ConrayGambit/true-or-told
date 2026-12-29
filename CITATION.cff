@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "No citation is required. If you would like to cite this project, use this."
+title: "True or Told: a storytelling skill for screen and page"
+type: software
+authors:
+  - name: ConrayGambit
+version: 0.3.0
+date-released: 2026-12-29
+license: MIT-0
+repository-code: "https://github.com/ConrayGambit/true-or-told"

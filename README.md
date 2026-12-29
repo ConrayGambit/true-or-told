@@ -1,18 +1,21 @@
 # True or Told
 
-A storytelling skill for Claude and other agents that read `SKILL.md`. It works for the screen and the page: Shorts, documentaries, ads, short stories, novels, memoirs, children's books and more.
+**A storytelling skill for the screen and the page.** It starts with one question: is this true, or is it told?
 
-It asks one question first: **is this true, or is it told?** True stories, invented stories, stories based on real events and legends each get their own rules for facts, twists, dialogue and labels.
+[![Version 0.3.0](https://img.shields.io/badge/version-0.3.0-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
+
+For Claude and other AI agents that read `SKILL.md`. Use it for Shorts, documentaries, ads, short stories, novels, memoirs, poems, radio, comedy and children's books.
 
 ## What it does
 
-- **Truth first.** For anything not purely fiction, it makes a list before writing: what happened, what someone claims, what is uncertain, what is often told wrongly and what is invented. You see all of it, or only the problems, depending on the piece.
-- **Tight, natural or loose.** It picks how neat a plot should be and tells you. Say "tighter" or "looser" to change it.
-- **At most three questions** before it starts.
-- **One story, page to screen and back.** See [The Green Cup](examples/the-green-cup.md), written both ways.
-- **Humaniser built in.** It fixes the shape of a story before the words, then removes the usual machine signs.
-- **Southern African storytelling.** Call and answer, returning song, openings and closes, and how to credit and ask permission. This part needs contributors.
-- **Honest sources.** [sources.md](skills/true-or-told/references/sources.md) says what was read in full, in part, or only through summaries.
+| | |
+|---|---|
+| **Truth first** | True stories, inventions, stories based on fact, and legends each get their own rules. For anything not purely fiction, it lists what happened, what is claimed, what is uncertain, what is often told wrongly and what is invented, before writing. |
+| **Few questions** | Three at most, before it starts. |
+| **Tight, natural or loose** | It picks how neat the plot should be. Say "tighter" or "looser" to change it. |
+| **Page to screen and back** | See [The Green Cup](examples/the-green-cup.md), written both ways. |
+| **Cold read** | One reader looks for machine habits, another guards the quality. |
+| **Southern African storytelling** | Call and answer, returning song, openings and closes, and how to credit and ask permission. |
 
 ## Install
 
@@ -27,21 +30,20 @@ It asks one question first: **is this true, or is it told?** True stories, inven
 - "Here is my short story. Why does it sound like AI?"
 - "Plan a children's book with a song that comes back."
 
-## Status
+## Does it work?
 
-Version 0.2. Changed after a first test by its author. One worked example, no independent test yet. Test results, good or bad, are welcome.
+Partly, and we publish the evidence. In our [first blind test](tests/2026-12-29/README.md), version 0.2 was no better than using no skill, and its writing still looked like AI. The new cold read cut that look from 71 to 54 out of 100, but readers liked most of the originals more. Version 0.3 tries to fix that and has not been tested yet. All reviewers so far were AI.
 
-## Help wanted
+## Project pages
 
-- Storytellers and first-language speakers of southern African languages: corrections to [southern-african.md](skills/true-or-told/references/southern-african.md) come first.
-- Side-by-side tests with and without the skill.
-
-Please do not submit text copied from books, or traditional stories you do not have permission to share.
-
-## Similar projects
-
-[Storycraft](https://github.com/Murisixz/storycraft), [Story Skills](https://github.com/danjdewhurst/story-skills) for novels with a continuity checker, [Sepia](https://github.com/Nanako0129/sepia) for repairing AI-sounding fiction.
+| Page | What is in it |
+|---|---|
+| [Version history](CHANGELOG.md) | What changed and why |
+| [Roadmap](ROADMAP.md) | Known problems, next repairs, proposals |
+| [Credits and sources](CREDITS.md) | Every person, video, book and repository used |
+| [Tests](tests/2026-12-29/README.md) | Method, results, limits and all test pieces |
+| [Contributing](CONTRIBUTING.md) | How to help |
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md). Written with the help of Claude.
+Free for anyone, for any use, including commercial. No permission, payment or credit needed ([MIT No Attribution](LICENSE)). One adapted list keeps its original author's notice, already included in [NOTICE.md](skills/true-or-told/NOTICE.md).

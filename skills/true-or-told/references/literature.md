@@ -64,8 +64,9 @@ Raise the question within the first few lines. A slow, pleasant start still need
 | Business or how-to | One promise, one idea per chapter, true cases, a next step | |
 | Essay | A question followed openly, able to change its mind | |
 | Children's | The child solves the problem; repetition; read aloud; words suited to the age | Picture book often under 600 |
-| Poetry | Image, sound and line break do the work; cut what explains | |
+| Poetry | Image, sound and line break do the work. See `forms.md` | |
 | Stage or screenplay | Only what can be seen and heard | |
+| Radio or podcast | Only what can be heard. See `forms.md` | |
 | Horror | Ordinary life, then one wrong detail; hold back the monster; dread before shock | |
 | Crime | Fair clues, more than one good suspect, a human cause | |
 | Romance | Two people changed by each other; a real obstacle | |

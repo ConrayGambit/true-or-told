@@ -25,7 +25,10 @@ Ideas are put in our own words. Each entry says how it was used, so nobody mista
 - South African law: extracts from WIPO, the dtic and gov.za.
 
 ## Humaniser
-Pattern list adapted from blader/humanizer (MIT), itself based on Wikipedia's "Signs of AI writing". See CREDITS.md.
+Pattern list adapted from blader/humanizer (MIT), itself based on Wikipedia's "Signs of AI writing". See CREDITS.md in the repository.
+
+## Our own tests
+`forms.md` and `cold-read.md` come from general craft knowledge and from the blind test in `tests/`, run on 29 December 2026 with AI writers and AI reviewers.
 
 ## Adding a source
 1. Read it. Say honestly whether it was read in full, in part or through a summary.

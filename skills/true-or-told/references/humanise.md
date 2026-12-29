@@ -9,8 +9,10 @@ Fix this first. Changing words cannot rescue a machine-made shape.
 - Feelings shown only as hearts pounding and breath catching.
 - Endings where everyone has grown and accepted things.
 - The opposite habit: every piece ending on one quiet, unexplained picture.
+
+After all four passes, run `cold-read.md`.
 - Every paragraph built the same way, or every scene the same length.
-- No real places, prices, songs or names.
+- Nothing real in it: places, prices, songs and names are missing.
 
 Choose three to five changes that suit this piece. Applying every rule to every story creates a new pattern.
 

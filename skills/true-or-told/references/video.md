@@ -40,6 +40,8 @@ A sharp line, question, joke, reveal, or a reference fans will quote. End right 
 | Time | Words | On screen | Movement and sound | Source or "invented" |
 |---|---|---|---|---|
 
+For a Short, two columns are enough: words, on screen. For narration only, write the words and keep the truth list beside them.
+
 - Find the key visual first: the one picture or clip that carries the story. None? Draw one or change the idea.
 - The picture shows the thing at the moment it is named.
 - Mark each row as evidence or mood. In non-fiction, evidence must be real.
@@ -73,7 +75,7 @@ First frame clear with the sound off? Each picture shows what is said? A last li
 After posting, look at where people leave and change that moment next time.
 
 ## Lengths
-About 150 spoken words a minute, plus pauses. Count the words before showing the script. Starting points only; the channel's own results come first.
+About 150 spoken words a minute, plus pauses. Count the words before showing the script. Starting points only; the user's brief and the channel's own results come first.
 
 | Format | Shape | Length | Words |
 |---|---|---|---|

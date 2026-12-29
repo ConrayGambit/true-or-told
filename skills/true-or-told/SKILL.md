@@ -16,7 +16,8 @@ Find the story, write it for a screen or a page, then make every line sound like
 | Anything for the page | `references/literature.md` |
 | Choosing a shape | `references/structures.md` |
 | Folktales, spoken stories, southern African work | `references/southern-african.md` |
-| Every finished draft | `references/humanise.md` |
+| Poems, radio, podcasts, comedy | `references/forms.md` |
+| Every finished draft | `references/humanise.md`, then `references/cold-read.md` |
 | Where a rule came from, or adding a source | `references/sources.md` |
 
 ## 1. Ask first
@@ -53,7 +54,7 @@ For fiction, add one line, not a question: "I'll keep the plot natural, with one
 - Audience: one real type of person, and what they already know.
 - Takeaway (screen) or question (page): one sentence. If it needs an "and", it is two pieces.
 - Feeling at the end: pick one.
-- Form, length and age group.
+- Form, length and age group. The user's length beats any table here. Say what is counted: spoken words only, or names, titles and cues too.
 - Material available, and the right to use it.
 
 ## 3. Truth list
@@ -66,6 +67,7 @@ Make this **before the script or draft** for everything except pure fiction. Do 
 - Go to the earliest source you can reach. Popular retellings copy each other. Say which sources were read and which were only quoted by someone else.
 - "Often told wrongly" holds the well-known version that the evidence does not support. It is often the best part of the story.
 - Write from the list. A claim stays a claim in the script: "he said he asked them", not "he asked them".
+- The narrator's own opinions and comparisons are not evidence. Make them sound like opinions.
 - After writing, check every line and picture against the list again.
 
 | Piece | Show the user |
@@ -113,6 +115,18 @@ If no angle would hold a stranger for ten seconds or one page, say so and sugges
 
 ## 6. Story engine
 
+Not every rule suits every piece. If short of room, these matter most:
+
+| Piece | First three |
+|---|---|
+| Short video, advert | One question, cause, a clear first picture |
+| Documentary, true story | Truth list, one question, whose word it rests on |
+| Short story, novel | Someone who wants something, something in the way, turn and discovery |
+| Children's | Repeat on purpose, child or animal solves it, sound |
+| Poem | Image, sound, the turn |
+| Scene, audio | Want against want, voices that differ, what is left unsaid |
+| Comedy | A small thing wanted badly, straight face, logic that makes it worse |
+
 - **End first.** Choose the final feeling and the ending, then what leads there. Writers who prefer to explore may draft freely, then rewrite towards the ending they find.
 - **One question.** The opening raises a question the audience wants answered. Write it down. If you cannot, change the opening.
 - **Someone who wants something**, has a personal reason, and can lose.
@@ -131,26 +145,24 @@ If no angle would hold a stranger for ten seconds or one page, say so and sugges
 
 ## 7. Write
 
-Follow the reference file for the form. For long work, get approval on a sample before going on.
+Follow the reference file for the form. For long work, get approval on a sample before going on. If nobody can answer, finish one complete piece, list the choices you made, and stop there.
 
-## 8. Humanise
+## 8. Humanise and cold read
 
-Run `references/humanise.md` on every draft, title, caption and description.
+Run `references/humanise.md` on every draft, title, caption and description. Then run `references/cold-read.md`: one reader looks for machine habits, another judges which version is better. Keep only changes that pass both.
 
 ## 9. Check
 
-Score 1 to 10, fix anything under 8, at most three rounds, then report what is still weak.
+Do not score yourself. Answer each with a quote or a number.
 
-1. The opening raises the written question?
-2. Right tightness for the setting?
-3. A new question after each answer?
-4. Rhythm varied, and sounds like a person?
-5. No machine signs left?
-6. The ending is earned, clear enough, and not the same as the last one?
-7. Right for its type: every line matches the truth list, or fiction consistent and labelled?
-8. Length counted, and inside what was asked?
+1. Which line raises the main question, and which answers it?
+2. Which is the weakest line? Replace it.
+3. Is the length inside what was asked? Count it.
+4. Does every line and picture match the truth list, or, in fiction, the story's own rules and label?
+5. Is the ending different in kind from the user's last few pieces?
+6. What would a stranger find confusing?
 
-Then remove each line or scene in turn. If nothing is lost, leave it out. Scores are a judgement, not a prediction of views or sales.
+Then remove each line or scene in turn. If nothing is lost, leave it out. Tell the user what is still weak.
 
 ## 10. Limits
 
