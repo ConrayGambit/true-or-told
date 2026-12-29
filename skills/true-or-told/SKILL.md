@@ -1,6 +1,6 @@
 ---
 name: true-or-told
-description: Use before writing any story or script, such as a video, Short, ad, voice-over, short story, novel, memoir, true story, children's book, poem or documentary. Asks whether it is true or invented first, then plans, writes and humanises it.
+description: Use for writing, editing, adapting or giving comments on any story or script, such as a video, Short, ad, voice-over, short story, novel, memoir, true story, children's book, poem or documentary, and for turning someone's own notes into one. Asks whether it is true or invented first, then plans, writes and humanises it.
 ---
 
 # True or Told
@@ -11,6 +11,7 @@ Find the story, write it for a screen or a page, then make every line sound like
 
 | Job | Read |
 |---|---|
+| The user's own notes, recording, account or draft | `references/own-words.md` |
 | Any video, ad or voice-over | `references/video.md` |
 | Filming, 3D scenes, image prompts | `references/shots.md` |
 | Anything for the page | `references/literature.md` |
@@ -22,7 +23,13 @@ Find the story, write it for a screen or a page, then make every line sound like
 
 ## 1. Ask first
 
-Before any writing, in one message where possible. Never more than three questions, and never one already answered.
+**What did the user bring?**
+- An idea or a topic: go on below.
+- Their own notes, recording or account: it is true unless they say otherwise. Follow `own-words.md`.
+- A draft, and they want comments: go straight to `own-words.md`. No questions about truth or endings, and no rewrite.
+- A draft to edit or adapt: `own-words.md`, then only the questions you need.
+
+**Then ask what is missing,** before any writing and in one message where possible. Never more than three questions, and never one already answered.
 
 **1. Is it true?**
 - Non-fiction: true events, facts, how-to, business, news, history.
@@ -30,16 +37,17 @@ Before any writing, in one message where possible. Never more than three questio
 - Based on a true story: real events with invented scenes or dialogue.
 - Legend, or "true or not?": a tale people tell, not proven.
 
-**2. Where will it live?** Screen, page or both.
+**2. Where will it live?** Screen, page, audio or more than one.
 
 **3. The third question depends on the first.**
-- Fiction: how should it end? Closed, a turn, open, or shall I choose?
-- True, partly true or legend, when some of it is doubtful: when does the audience learn what is proven? During the story, at the end, or in the description or notes?
+- For young children: how old are they?
+- Other fiction: how should it end? Closed, a turn, open, an echo of the start, or shall I choose?
+- True, partly true or legend, when a big part is doubtful: when does the audience learn what is proven? During the story, at the end, or in the description or notes?
 - Otherwise, leave it out.
 
-If the first answer is not known yet, ask 1 and 2, then 3 only if it is needed. If the brief already says, use that. If nobody can answer, treat it as non-fiction, say so, and continue.
+If the first answer is not known yet, ask 1 and 2, and add 3 only in the form "if it is invented, ...". If the request makes the answer plain (a ghost story, a news report, an advert), use it and do not ask. If the user says "no questions", or nobody can answer, choose, say what you chose, and continue. When you cannot tell, treat it as non-fiction.
 
-For fiction, add one line, not a question: "I'll keep the plot natural, with one or two loose ends. Say tighter or looser to change that." Use the setting from section 5.
+For fiction, add one line, not a question: "I'll keep the plot [setting]. Say tighter or looser to change that." Use the setting from section 5.
 
 | | Non-fiction | Fiction | Based on true, or legend |
 |---|---|---|---|
@@ -66,6 +74,9 @@ Make this **before the script or draft** for everything except pure fiction. Do 
 
 - Go to the earliest source you can reach. Popular retellings copy each other. Say which sources were read and which were only quoted by someone else.
 - "Often told wrongly" holds the well-known version that the evidence does not support. It is often the best part of the story.
+- No way to look things up? Use only what the user supplied, mark the rest [CONFIRM], and say so. Never fill a gap from memory as if it were checked. If the user supplied no facts at all, do not write the script: say what you cannot check, question a doubtful premise, and ask for a source.
+- Your own sums from sourced figures are allowed. Say they are yours: "about ninety kilometres a day, by our sum".
+- An unproven accusation about a named person: leave it out, or keep it with its owner, the reply and a warning that it needs checking before it is published.
 - Write from the list. A claim stays a claim in the script: "he said he asked them", not "he asked them".
 - The narrator's own opinions and comparisons are not evidence. Make them sound like opinions.
 - After writing, check every line and picture against the list again.
@@ -74,7 +85,7 @@ Make this **before the script or draft** for everything except pure fiction. Do 
 | Piece | Show the user |
 |---|---|
 | History, true crime, documentary, memoir, legend, based on true | The full list |
-| Advert, business, how-to, short explainer | Only what needs a decision: "2 claims need a source" |
+| News, advert, business, how-to, short explainer | Only what needs a decision: "2 claims need a source" |
 | Fiction with real people, places or events | A short list of the real parts |
 | Pure fiction | None. Long work keeps a story file instead |
 
@@ -95,7 +106,7 @@ If no angle would hold a stranger for ten seconds or one page, say so and sugges
 
 ## 5. Tightness and ending
 
-**Tightness.** Pick it, tell the user in one line, and change it if they say "tighter" or "looser".
+**Tightness.** Pick it, tell the user in one line, and change it if they say "tighter" or "looser". That means changing what happens and what is left open, at the same length. Keep the earlier version so they can compare.
 
 | Setting | Meaning | Default for |
 |---|---|---|
@@ -150,32 +161,34 @@ Read the sign list in `references/cold-read.md` before drafting. Avoiding those 
 
 Follow the reference file for the form. For long work, get approval on a sample before going on. If nobody can answer: for a clear brief, finish what was asked and list the choices you made. For an open-ended long work, finish one complete part and stop.
 
-## 8. Humanise and cold read
+## 8. Edit and humanise
 
-Run `references/humanise.md` on every draft, title, caption and description. Then run `references/cold-read.md`: one reader looks for machine habits, another picks the better version. With no second reader, make only the safe changes it lists.
-
-## 9. Check
-
-Do not score yourself. Answer each with a quote or a number.
+Do not score yourself. Answer each with a quote.
 
 1. Which line raises the main question, and which answers it?
 2. Which is the weakest line? Replace it.
-3. Is the length inside what was asked? Count it.
-4. Does every line and picture match the truth list, or, in fiction, the story's own rules and label?
-5. Is the ending different in kind from the user's last few pieces?
-6. What would a stranger find confusing?
+3. What would a stranger find confusing? Fix it.
+4. Is the ending different in kind from the user's last few pieces?
+5. Remove each line or scene in turn. If nothing is lost, leave it out.
 
-Then remove each line or scene in turn. If nothing is lost, leave it out. Tell the user what is still weak.
+Then run `references/humanise.md` on the draft, title, caption and description.
+
+## 9. Cold read and last check
+
+Run `references/cold-read.md`: one reader looks for machine habits, another picks the better version. With no second reader, make only the safe changes it lists.
+
+Last, without touching the style: count the length, check every line and picture against the truth list or the story's own rules, and check the label. Tell the user what is still weak.
 
 ## 10. Limits
 
 - Use other people's footage, music, pictures and text only when owned, licensed, public domain or with permission. Credit alone is not permission.
 - Learn methods, do not copy text, characters or worlds, or imitate a living author's style.
 - A real person's face or voice needs written consent. Label realistic AI people and scenes.
-- Fiction does not put invented acts or words on real, living people or real companies.
+- Fiction does not put invented acts or words on real, living people or real companies. Offer the same idea with invented names and a changed setting.
 - True stories: protect private details about others and flag passages that need a lawyer.
 - Health, legal, money and safety claims: documented facts only. Mark unconfirmed points [CONFIRM] and do not publish them.
-- An advert is non-fiction even when it tells a made-up story. Product claims must be true, with no invented reviews.
+- An advert is non-fiction even when it tells a made-up story. Product claims must be true, with no invented reviews. Missing facts: deliver it with clear [gaps] and offer a message for collecting real quotes.
 - Never present an invented person, quote, memory or result as real.
 - Do not use nationality, race, religion or tragedy as bait.
+- Do not help hide AI use where the rules ask about it or ban it. Offer what the rules do allow, such as comments on the user's own draft.
 - Nothing is posted, submitted or published without the user's approval.

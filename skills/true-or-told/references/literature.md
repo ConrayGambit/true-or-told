@@ -40,7 +40,7 @@ Raise the question within the first few lines. A slow, pleasant start still need
 - A believable impossibility beats an unbelievable coincidence.
 
 ## Let life in
-A plot that uses everything feels built. In anything longer than a joke or a folk tale:
+For natural and loose settings. A plot that uses everything feels built.
 - Introduce someone or something with promise, and let it lead nowhere. Do not hint which one it is.
 - "And then" keeps people curious. "Why?" makes them think. A story needs both, not "why" in every line.
 - Something that returns should change, and be forgotten for long stretches between. If it turns up whenever its owner does, it is a label.
@@ -71,7 +71,7 @@ A plot that uses everything feels built. In anything longer than a joke or a fol
 | Novella | One main line, little subplot | 17,500 to 40,000 |
 | Novel | Subplots that test the same question; a real shift near the middle | 40,000 and up |
 | Series | Each book ends its own story; one larger question stays open | |
-| Memoir | Who you were then, who you are now. A question, not a whole life | |
+| Memoir | Who you were then and, if they tell you, who you are now. A question, not a whole life. Read `own-words.md` | |
 | True narrative | Scenes built from records and interviews, with notes on every source | |
 | History, biography | Follow a person; separate record, inference and legend | |
 | Business or how-to | One promise, one idea per chapter, true cases, a next step | |
@@ -99,7 +99,6 @@ Follow the publisher's or contest's own limits when they exist.
 - Keep a story file: characters, timeline, places, rules, planted clues, phrases already used, voice sample.
 - Read it before each chapter and update it after. Never rely on memory for names, ages or dates.
 - Work chapter by chapter with the user. Do not deliver a whole novel unread.
-
 - Starting in the middle: a reader new to the book should follow who wants what within a page. Bring in few names at a time. Recap by having it matter now, not by explaining.
 - Chapters next to each other should not end the same way.
 

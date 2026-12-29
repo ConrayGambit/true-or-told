@@ -20,7 +20,9 @@ Everyone and everything known to have shaped this project. The rules are written
 
 No text or code was copied from any of them, apart from the adapted humanizer list.
 
-The humanizer project is itself based on ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by Wikipedia's WikiProject AI Cleanup.
+The humanizer project is itself based on ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by Wikipedia's WikiProject AI Cleanup. Wikipedia text is shared under CC BY-SA 4.0. No sentences were copied from it.
+
+Sepia rests its warning about over-tidy plots on the StoryScope study ([arXiv 2604.03136](https://arxiv.org/abs/2604.03136)). We read Sepia's README, not the study.
 
 ## Videos (transcripts read in full)
 
@@ -54,15 +56,18 @@ The humanizer project is itself based on ["Signs of AI writing"](https://en.wiki
 - Nwabisa Plaatjie, [thesis on ntsomi and *Xhalanga Blues*](https://open.uct.ac.za/server/api/core/bitstreams/5d148c0a-b46f-44b8-a8a3-4393aa8b4b13/content), University of Cape Town: search extracts.
 - [iafrika.org](https://iafrika.org/xh/iintsomi-zesixhosa/) and [Sesotho Web](http://www.sesotho.web.za/oralliterature.htm): search extracts on openings and answers.
 - [The Digital Bleek and Lloyd](https://digitalbleeklloyd.uct.ac.za/): conditions of use.
-- Law: search extracts from [WIPO](https://www.wipo.int/wipolex/en/legislation/details/13714) and the [dtic](http://www.thedtic.gov.za/wp-content/uploads/thedti-IPLAA.pdf).
+- Kishotenketsu: general reference articles.
+- School material: search extracts from South African education documents.
+- Law: search extracts from gov.za, [WIPO](https://www.wipo.int/wipolex/en/legislation/details/13714) and the [dtic](http://www.thedtic.gov.za/wp-content/uploads/thedti-IPLAA.pdf).
 
 ## Test material
 
 - Waratah facts: [Mike Dash](https://aforteantinthearchives.wordpress.com/2009/07/08/waratah-a-fresh-look-at-the-legend-of-the-bloody-swordsman/), quoting The Times of 17 December 1910; [State Library of South Australia](https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah); [Mail & Guardian](https://mg.co.za/?p=277586), 14 July 1999, and [3 May 2004](https://mg.co.za/?p=483060). The popular version is a summary of several websites.
 - Human comparison pieces: Edward Thomas, "A Gentleman" (1917), and Stephen Leacock, "A Christmas Letter" (1910), from Project Gutenberg.
 - Maya Fowler, "Tortoise Finds His House", [African Storybook](https://africanstorybook.org) (CC BY), from the [global-asp/asp-source](https://github.com/global-asp/asp-source) repository. Used as a human comparison piece.
-- Two stories by unnamed Reddit writers, from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts). Used for comparison only, not copied here.
-- Woltemade facts: [Wikipedia](https://en.wikipedia.org/wiki/Wolraad_Woltemade).
+- Five stories and personal accounts by unnamed Reddit writers, from the [WritingPrompts dataset](https://huggingface.co/datasets/euclaise/writingprompts). Used for comparison, or as raw material in two tests. Neither they nor the pieces made from them are copied here.
+- Ursula Nafula, "My first pair of shoes", African Storybook (CC BY). Used as a human comparison piece.
+- Woltemade and Dick King facts: Wikipedia, on [Wolraad Woltemade](https://en.wikipedia.org/wiki/Wolraad_Woltemade) and [Dick King](https://en.wikipedia.org/wiki/Dick_King).
 
 ## Something missing or wrong?
 

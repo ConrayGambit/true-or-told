@@ -2,6 +2,28 @@
 
 Newest first. Each version is also a tag in this repository.
 
+## 0.5.0 (29 December 2026)
+
+**Why:** an outside-style review of the whole repository, 18 test requests, and the first test of the full two-reader check. See [the results](tests/2026-12-29-v0.5/README.md).
+
+**Added**
+- `own-words.md`: working from the user's own notes or recording, commenting on a draft, light editing, and turning a piece into another form. The README promised this, but the skill had no instructions for it.
+- What to do with no way to look things up, an unproven accusation about a named person, or missing advert facts.
+- A clear finish line for version 1.0.
+- A second example, install steps and an index of the tests.
+
+**Changed**
+- The skill now also starts when someone wants comments or edits, not only new writing.
+- Editing comes before the cold read, so it cannot undo the reader's choice.
+- The cold read says what it can and cannot do, and tries adding something true about a person before cutting.
+- isiXhosa, isiZulu and Sesotho work is parked.
+
+**Fixed**
+- The fixed "one or two loose ends" line clashed with tight pieces.
+- Test pages now say which version each round used, which briefs were reused, and that the short documentary lost in 0.4.
+- AI-look figures in the README and roadmap were rounded wrongly.
+- Missing credits added.
+
 ## 0.4.0 (29 December 2026)
 
 **Why:** repairs from new tests with new pieces. See [the results](tests/2026-12-29-v0.4/README.md).

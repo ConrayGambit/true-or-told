@@ -10,6 +10,10 @@ Run this last. Clean words are not enough: in our blind tests, a too-perfect sha
 3. **Reader.** Gets both versions in any order, is not told which is new or that AI is the subject, and picks the one to publish.
 4. **Decide change by change.** Keep only what the reader prefers. If nothing is better, publish the first version.
 
+Expect to keep little. In our test with separate readers, two of eleven changes were liked by both. Those two gave a character something real: a kindness that cost him money, a cousin with an opinion. Cutting jokes and flattening lines lost nearly every time. So when a passage looks machine-made, first try adding one true thing about the person instead of taking something away.
+
+**Know what it can do.** On invented stories it improves the piece a little and hardly changes how machine-made it looks. The user's own words change that far more. See `own-words.md`.
+
 Sceptic and reader should be people or fresh agents who did not write the piece.
 
 **Working alone?** You cannot do this blind, so do less. In our test, one writer doing both jobs improved one piece of three and harmed two. Alone, for the cold read make only these safe changes: cut a line that explains a feeling already shown, cut an announcement, and correct facts. Ordinary editing is separate and still allowed. Do not cut endings, jokes or a character's lively line. Tell the user no second reader saw it.

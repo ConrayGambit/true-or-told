@@ -2,6 +2,8 @@
 
 An original story, written to show the rules at work. **Type:** fiction. **Lives on:** page and screen. **Question:** who is the second cup for? **Feeling:** a quiet ache.
 
+Quiet loss and one ordinary object is also the habit the skill warns about. It is here to show the rules, not as a mood to copy. For something sillier, see [the man in the wardrobe](../tests/2026-12-29-v0.4/with-skill/short.md).
+
 ## For the page
 
 My grandmother set out two cups every night until she died.

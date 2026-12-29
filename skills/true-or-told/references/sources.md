@@ -28,7 +28,7 @@ Ideas are put in our own words. Each entry says how it was used, so nobody mista
 Pattern list adapted from blader/humanizer (MIT), itself based on Wikipedia's "Signs of AI writing". See CREDITS.md in the repository.
 
 ## Our own tests
-`forms.md` and `cold-read.md` come from general craft knowledge and from the blind tests in `tests/`, run on 29 December 2026 with AI writers and AI reviewers.
+`forms.md`, `cold-read.md` and `own-words.md` come from general craft knowledge and from the blind tests in `tests/`, run on 29 December 2026 with AI writers and AI reviewers.
 
 ## Adding a source
 1. Read it. Say honestly whether it was read in full, in part or through a summary.

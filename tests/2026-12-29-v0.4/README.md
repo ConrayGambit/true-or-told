@@ -1,6 +1,6 @@
-# Blind tests of version 0.4, 29 December 2026
+# Tests that led to version 0.4, 29 December 2026
 
-The [first test](../2026-12-29/README.md) showed two faults: writing made with the skill looked no less like AI, and fixing that made it less enjoyable. These two rounds tested the repairs.
+The [first test](../2026-12-29/README.md) showed two faults: writing made with the skill looked no less like AI, and fixing that made it less enjoyable. These two rounds tested the repairs. Round 1 used version 0.3 with the first repairs added. Round 2 used the further repairs that became 0.4.0, on two pieces only.
 
 ## Method
 
@@ -41,7 +41,7 @@ AI look runs from 0 (surely a person) to 100 (surely AI). Each figure is the ave
 | Novel chapters, same brief | 80 | 85 | 8.5 | 8.0 | **Both with** |
 | Six-minute documentary | 78 | 85 | 7.75 | 7.75 | One each |
 
-One reviewer scored each piece for AI look. The documentary used the [first test's Waratah brief](../2026-12-29/briefs/BRIEFS.md), because an example in the repaired skill gave away the ending of the Woltemade one. That example was removed and the spoiled attempt was not counted.
+One reviewer scored each piece for AI look. The documentary used the [first test's Waratah brief](../2026-12-29/briefs/BRIEFS.md), because an example in the repaired skill gave away the ending of the Woltemade one. That example was removed and the spoiled attempt was not counted. The short documentary itself was therefore not retested here. The version without the skill is the [first test's script](../2026-12-29/without-skill/long_video.md).
 
 ## What this shows
 
@@ -52,6 +52,7 @@ One reviewer scored each piece for AI look. The documentary used the [first test
 ## Limits
 
 - All writers and reviewers were the same AI model family. No people took part.
+- Round 2 reused two briefs that the skill had met before: the novel brief from round 1, and the Waratah brief from the first test.
 - One attempt per piece. Gaps of half a point or a few percent may be chance.
 - Two of the three human pieces were amateur stories with rough edges, which makes them easy to spot. The third was a published picture book, which some reviewers partly recognised.
 - Small wording changes were made to the skill after round 2: one line on what to do when form rules and the sign list disagree.

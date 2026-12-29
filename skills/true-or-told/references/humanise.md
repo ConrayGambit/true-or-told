@@ -5,7 +5,7 @@ After the draft, before approval. Keep the meaning and the facts. The aim is bet
 ## Pass 1: the shape
 Fix this first. Changing words cannot rescue a machine-made shape.
 - A narrator who explains the theme.
-- Every event neatly causing the next.
+- Every event neatly causing the next, unless the setting is tight.
 - Feelings shown only as hearts pounding and breath catching.
 - Endings where everyone has grown and accepted things, or the opposite habit, one quiet, unexplained picture.
 - Every paragraph built the same way, or every scene the same length.

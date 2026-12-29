@@ -8,15 +8,16 @@ Make the truth list first, unless it is pure fiction. Then write the last line, 
 - For practice or small stories: pick something ordinary and write three lines (set-up, snag, ending) and the feeling.
 
 ## Last line
-A sharp line, question, joke, reveal, or a reference fans will quote. End right after the payoff, with no recap. In a true story, end on a person rather than a date, award or statistic. For a Short, let it lead back into the first line so it loops.
+A sharp line, question, joke, reveal, or a reference fans will quote. End right after the payoff, with no recap. In a true story, end on a person rather than a date, award or statistic. The last two lines must not say the same thing twice. For a Short, let it lead back into the first line so it loops.
 
 ## First line
-- What and why it matters, then who and how, then when and where.
+- What and why it matters, then who and how, then when and where. In a true story, say early what the person is trying to do and what happens if they fail.
 - Weak: "Last month our team was at a conference in Durban..."
 - Strong: "Your company can be deregistered for skipping its annual returns."
 - Fiction may open on an action or a wrong detail.
 - Raise the question by comparing a known thing with an unknown one, or with a surprising premise.
 - Avoid "wait till you see this", greetings and definitions.
+- If the story turns on a surprise, the title, first line and first picture must not give it away.
 - Next, hint at the ending in one short line. Skip "let's get started".
 
 ## Middle
