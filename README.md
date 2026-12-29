@@ -2,7 +2,7 @@
 
 **A storytelling skill for the screen and the page.** It starts with one question: is this true, or is it told?
 
-[![Version 0.5.0](https://img.shields.io/badge/version-0.5.0-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
+[![Version 0.5.1](https://img.shields.io/badge/version-0.5.1-blue)](CHANGELOG.md) [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-green)](LICENSE) [![Status early](https://img.shields.io/badge/status-early-orange)](ROADMAP.md)
 
 For Claude and other AI agents that read `SKILL.md`. Use it for Shorts, documentaries, ads, short stories, novels, memoirs, poems, radio, comedy and children's books.
 

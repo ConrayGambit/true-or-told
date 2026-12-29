@@ -2,6 +2,11 @@
 
 Newest first. Each version is also a tag in this repository.
 
+## 0.5.1 (29 December 2026)
+
+- Video guidance extended from four more videos on [Kallaway's channel](https://youtube.com/@kallawaymarketing): the lines right after the opening, plain stakes, linking one question to the next, and selling or teaching.
+- Last addition before the test with people. Not tested yet.
+
 ## 0.5.0 (29 December 2026)
 
 **Why:** an outside-style review of the whole repository, 18 test requests, and the first test of the full two-reader check. See [the results](tests/2026-12-29-v0.5/README.md).

@@ -4,7 +4,7 @@ What is known to be wrong, what comes next, and what is only an idea.
 
 ## The finish line: version 1.0
 
-Version 1.0 is done when all five are true. No new features are added before then.
+Version 1.0 is done when all five are true. Nothing more is added before then.
 
 | # | Goal | Now |
 |---|---|---|
@@ -25,7 +25,7 @@ Not needed for 1.0: looking fully human, and the parked languages below. After 1
 | 1 | Invented stories and scripts still look machine-made, about 85 to 90 out of 100 | Accepted limit, published openly. A person's own words bring it down to between 10 and 14 |
 | 2 | True stories are not better than without the skill | Partly repaired in 0.5.0. The human test decides |
 | 3 | Every test writer, reviewer and marker so far is an AI | Next step |
-| 4 | The last small wording changes in 0.5.0 are untested | Covered by the re-run before 1.0 |
+| 4 | The last small wording changes in 0.5.0 and the video lines in 0.5.1 are untested | Covered by the re-run before 1.0 |
 | 5 | Several books are known only from summaries | Listed honestly in the sources |
 | 6 | A whole novel has never been tested | After 1.0 |
 

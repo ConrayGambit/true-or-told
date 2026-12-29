@@ -19,9 +19,20 @@ A sharp line, question, joke, reveal, or a reference fans will quote. End right 
 - Avoid "wait till you see this", greetings and definitions.
 - If the story turns on a surprise, the title, first line and first picture must not give it away.
 - Next, hint at the ending in one short line. Skip "let's get started".
+- Words, picture and on-screen title must be about the same thing. A viewer with the sound off should guess the subject.
+
+**The next one to three lines** decide who stays. Pick one, whichever is true and fits:
+- Proof: a real result, with its source.
+- What changes for the viewer.
+- The usual belief against the better one.
+- A name for the idea you will explain.
+- The obvious objection, answered.
+- A new or strange idea, said again more simply.
 
 ## Middle
+- Make the stakes plain: who it happens to, what they could lose, why now.
 - Start at about 70 out of 100 for tension and reach the first conflict early. Release, then climb again.
+- As one question closes, open the next in the same breath: "which would have worked, except..."
 - A new turn one to three times in a Short, every two to five minutes in a long video.
 - Pull to the end with a countdown: three steps, a closing circle, a deadline.
 - Give people a handhold: a film, brand, place or name they know.
@@ -30,6 +41,12 @@ A sharp line, question, joke, reveal, or a reference fans will quote. End right 
 - Talk to one friend. "Let me show you", not a lecture. The viewer is clever but does not know the background.
 - True stories: never stop the most tense moment to discuss sources. Put the doubt where the claim is made, in a few words, or in a calm place before or after. If the whole story rests on one weak source, say so once, and put the detail in the description.
 - In a long video, slow down once near the end and say what it means for people. Show both sides of a complicated truth.
+
+## Selling or teaching
+- Start from one problem a real customer has, in the words they would use.
+- Go from wide to narrow: what it is, why it matters, the approach, the steps, an example, one line to remember.
+- Say what you tried that failed, if it is true. Show real proof or none.
+- Ask people to act right after you have been useful, not at the start.
 
 ## Starting a conversation in the comments
 - Leave a real point to argue about: a choice, a ranking, a surprising but supported claim, a detail fans will spot.
@@ -52,7 +69,7 @@ For a Short, two columns are enough: words, on screen. For narration only, write
 - Give each video a look that suits its story: colours, type, texture, props, light.
 
 ## First two seconds
-Clear from one frame with the sound off. Movement, colour or contrast that differs from the feed. The subject visible at once. An on-screen title of three to seven words that adds to the spoken line. In a series, keep the same framing.
+Clear from one frame with the sound off. Movement, colour or contrast that differs from the feed. The subject visible at once. An on-screen title of three to seven words, on two lines at most and up for about three seconds, that adds to the spoken line. In a series, keep the same framing.
 
 ## Titles for long videos
 Write about seven. "How" and "why" suit non-fiction. Try two or three different picture ideas, not versions of one. The title is a promise: repeat it in the first minute, keep it by the end.

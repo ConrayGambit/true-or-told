@@ -6,7 +6,7 @@ Ideas are put in our own words. Each entry says how it was used, so nobody mista
 - Edgar Allan Poe, *The Philosophy of Composition* (1846): effect and ending first, a repeated line that changes meaning, contrast, meaning kept under the surface. We do not follow his claim about the most poetic subject.
 - Aristotle, *Poetics*, S. H. Butcher translation (Project Gutenberg 1974), in two sittings: one action rather than one life, turn and discovery, consistent inconsistency, believable impossibilities, seeing the scene, judging a line by who says it and why.
 - Sindiwe Magona, "Clawing at Stones", excerpt from *I Write the Yawning Void* (Wits University Press, 2023), in the Johannesburg Review of Books: call and answer, an involved audience, one story many tellers.
-- Video transcripts: Kallaway (four videos on story, mistakes, attention and a viral breakdown), Johnny Harris interviewed by David Perell, Jenny Hoyos interviewed by Jay Clouse, Max McCoy on small stories, and a Hindi guide to story, light and shots by Creative Mind.
+- Video transcripts: Kallaway (eight videos on story, mistakes, attention, hooks, the lines after the hook and selling). We use his methods, not his claims about brain chemistry, which we have not checked, Johnny Harris interviewed by David Perell, Jenny Hoyos interviewed by Jay Clouse, Max McCoy on small stories, and a Hindi guide to story, light and shots by Creative Mind.
 
 ## Read in part
 - E. M. Forster, *Aspects of the Novel* (1927, Project Gutenberg 70492): the chapters on story, people, plot, and pattern and rhythm. Not the introduction, fantasy, prophecy or conclusion. Curiosity against "why?", flat and round people, loose ends, endings that go stiff, the price of a strict pattern, and things that return changed.

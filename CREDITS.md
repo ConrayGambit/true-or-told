@@ -32,6 +32,10 @@ Sepia rests its warning about over-tidy plots on the StoryScope study ([arXiv 26
 | Kallaway | [How I Got 46 Million Views From ONE Short-Form Video](https://www.youtube.com/watch?v=VEcU_VnlX7c) |
 | Kallaway | [How to Become a Storytelling Genius (Dopamine Ladders)](https://www.youtube.com/watch?v=jtmstMt4WLc) |
 | Kallaway | [7 Storytelling Mistakes That Are KILLING Small Creators](https://www.youtube.com/watch?v=wgXGimZvDa4) |
+| Kallaway | [How to Master Storytelling (Beginner to Advanced)](https://www.youtube.com/watch?v=WluuZB_ck9Q) |
+| Kallaway | [How to Become A Master Storyteller (It'll Blow Up Your Business)](https://www.youtube.com/watch?v=W--tE9w_N_A) |
+| Kallaway | [The Psychology of Killer Hooks](https://www.youtube.com/watch?v=pNIYikmYsyw) |
+| Kallaway | [The 'Invisible' Hook That Makes Your Videos Impossible to Skip](https://www.youtube.com/watch?v=vmsDhY9ITlI) |
 | Jenny Hoyos, interviewed by Jay Clouse | [Shorts Genius Shares Everything She Knows](https://www.youtube.com/watch?v=As7abwNhG7Y) |
 | Johnny Harris, interviewed by David Perell | [Johnny Harris Reveals How He Writes YouTube Videos](https://www.youtube.com/watch?v=zq4b96m1AvM) |
 | Max McCoy | [how to find a story anywhere](https://www.youtube.com/watch?v=vR2jYnDeFH8) |
